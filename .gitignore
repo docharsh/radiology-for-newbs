@@ -1,6 +1,7 @@
 # Dependencies and builds
 node_modules/
 dist/
+.scan-cache/
 .venv/
 __pycache__/
 *.pyc

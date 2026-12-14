@@ -4,7 +4,7 @@ import { Enums as ToolEnums } from '@cornerstonejs/tools';
 import { MODALITIES, REGIONS } from '../catalog';
 import { geometry, getPhotos, getStudy, listCases, type Level, type Photo as Shot, type Study } from '../cases';
 import { Atlas } from './anatomy';
-import { AXIS, download, loadSeries, purge, Stage, start, volumeKey, type Pane, type Plane } from './engine';
+import { AXIS, download, filled, loadSeries, onFill, purge, Stage, start, volumeKey, type Pane, type Plane } from './engine';
 import Find from './Find';
 import Labels, { column, type Naming, type Placed } from './Labels';
 import Lens from './Lens';
@@ -41,6 +41,7 @@ export default function Viewer({ id }: { id: string }) {
   const [error, setError] = useState('');
   const [progress, setProgress] = useState(0);
   const [loaded, setLoaded] = useState<string[]>([]);
+  const [fill, setFill] = useState(1); // how much of the open series has arrived, while the rest loads behind the picture
   const [layout, setLayout] = useState<Layout>('single');
   const [plane, setPlane] = useState<Plane>('axial');
   const [series, setSeries] = useState('');
@@ -83,9 +84,9 @@ export default function Viewer({ id }: { id: string }) {
   const cross = useRef<number[]>(null); // the point the resident is reading, kept when the plane or layout changes
 
   /** Fetch one series with the names that belong to it. */
-  const bring = async (s: Study, sid: string, tell: (f: number) => void, key = sid) => {
+  const bring = async (s: Study, sid: string, tell: (f: number) => void, key = sid, at?: number) => {
     const q = s.series.find(x => x.id === sid)!, lab = q.labels ?? s.labels, need = lab && !outlines.current.has(s.id + lab.file), total = q.bytes + (need ? lab.bytes : 0); let a = 0, b = 0;
-    await Promise.all([loadSeries(s, q, f => { a = f * q.bytes; tell((a + b) / total); }),
+    await Promise.all([loadSeries(s, q, f => { a = f * q.bytes; tell((a + b) / total); }, at),
       need && download(`/cases/${s.id}/${lab.file}`, lab.bytes, f => { b = f * lab.bytes; tell((a + b) / total); }).then(d => outlines.current.set(s.id + lab.file, new Uint8Array(d)))]);
     atlases.current[key] ??= new Atlas(s, sid, lab && outlines.current.get(s.id + lab.file));
   };
@@ -100,13 +101,17 @@ export default function Viewer({ id }: { id: string }) {
         const beside = ph.some(Boolean) && !s.plane && innerWidth > 900, n = beside ? ph.findIndex(Boolean) : 0, l = s.levels[n], q = s.series.find(x => x.id === l?.series) ?? s.series[0];
         setPhotos(ph); if (beside) setLayout('anatomy');
         setStudy(s); setSeries(q.id); setPreset(l?.preset ?? (l?.series && q.preset) ?? s.presets[0]); setPlane(l?.plane ?? s.plane ?? 'axial'); if (l?.plane) cross.current = middle(s, q.id, l); if (s.region === 'upper' || s.region === 'lower' || s.modality === 'mri') setParts(PARTS); setSlab({ mm: s.slab ?? 0, mode: 'avg' }); setLevel(s.levels.length ? n : -1); document.title = `${s.title} | RfN`;
-        await bring(s, q.id, f => !gone && setProgress(f)); if (gone) return;
+        // Start loading at the opening key slice, so it is the first to show.
+        const g = geometry(s, q.id), at = l && (l.plane ?? 'axial') === 'axial' ? Math.round((l.z - g.origin[2]) / g.spacing[2]) : undefined;
+        await bring(s, q.id, f => !gone && setProgress(f), q.id, at); if (gone) return;
         stage.current = new Stage(); setLoaded([q.id]);
         if (s.kind === 'pathology') listCases().then(all => { if (!gone) setNormalId(all.find(c => c.modality === s.modality && c.region === s.region && c.kind !== 'pathology')?.id ?? ''); });
       } catch (e) { if (!gone) setError(e instanceof Error ? e.message : String(e)); }
     })();
     return () => { gone = true; stage.current?.destroy(); stage.current = null; atlases.current = {}; outlines.current.clear(); purge(); };
   }, [id]);
+  // Follow the series on screen as its remaining slices arrive.
+  useEffect(() => { const v = study && series ? volumeKey(study.id, series) : ''; setFill(filled.get(v) ?? 1); return onFill((x, f) => { if (x === v) setFill(f); }); }, [study, series, loaded.length]);
 
   const specs = useMemo<PaneSpec[]>(() => {
     if (layout === 'planes') return PLANES.map((p, i) => ({ id: 'abc'[i], plane: p, series }));
@@ -366,6 +371,7 @@ export default function Viewer({ id }: { id: string }) {
           </div>); })}
         {layout === 'anatomy' && study && photos[near] && <Photo id={study.id} shot={photos[near]!} title={study.levels[near].name} mode={quiz ? 'off' : naming} parts={parts} focus={focus || found} shown={shown} onFocus={setFocus} onPick={reveal} onGo={() => openLevel(near)}
           away={plane !== 'axial' ? 'Photographs are axial. Go to the matching slice' : gap > 2 ? `${gap} mm from this level. Go to the matching slice` : ''} />}
+        {!busy && fill < 1 && <div className="filling" role="status">Loading the other slices {Math.round(fill * 100)}%<progress value={fill} /></div>}
         {busy && <div className="loading"><p>Loading {study?.title ?? 'study'}</p><progress value={progress} /></div>}
         {help && <div className="help" role="dialog" aria-modal="true" aria-label="Shortcuts" onClick={() => setHelp(false)}>
           <div onClick={e => e.stopPropagation()}><h2>Shortcuts</h2><dl>{SHORTCUTS.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl><button className="main" autoFocus onClick={() => setHelp(false)}>Close</button></div>

@@ -1,2 +1,5 @@
 /fonts/*
   Cache-Control: public, max-age=2592000
+# Blocks of scan slices: the name changes whenever the scan does, so a browser may keep them for good.
+/cases/:case/z/*
+  Cache-Control: public, max-age=31536000, immutable
