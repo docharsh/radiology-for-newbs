@@ -18,7 +18,16 @@ h1,h2,h3,.brand,.normal strong{color:var(--title)}
 main{min-height:100dvh;display:flex;flex-direction:column}
 header{display:flex;align-items:center;gap:1.5rem;padding:1.25rem clamp(1rem,3vw,2.5rem)}
 .brand{line-height:1.2;font-size:1.75rem;font-weight:400;font-family:var(--brand-font);letter-spacing:.02em}
-.brand.home{font-size:clamp(2.5rem,5vw,4rem);line-height:1.3;padding:.2em 0 .1em}
+/* Landing logo: RFN; on hover or focus each initial unfolds into its word, one after another. */
+.brand.home{font-size:clamp(1.5rem,2.6vw,2.25rem);line-height:1.25;padding:.2em 0 .1em;cursor:default;outline-offset:6px;white-space:nowrap;min-height:2.2em;display:flex;align-items:center}
+.brand.home .w{display:inline-block;margin-right:0;transition:margin-right .45s cubic-bezier(.2,.7,.2,1)}
+.brand.home b{font-weight:400;font-size:1.6em;line-height:1;transition:font-size .45s cubic-bezier(.2,.7,.2,1)}
+.brand.home i{font-style:normal;display:inline-block;max-width:0;overflow:hidden;vertical-align:bottom;opacity:0;transition:max-width .55s cubic-bezier(.2,.7,.2,1),opacity .3s}
+.brand.home .w:nth-child(2) *{transition-delay:.07s}.brand.home .w:nth-child(3) *{transition-delay:.14s}
+.brand.home:hover .w,.brand.home:focus .w{margin-right:.45em}
+.brand.home:hover b,.brand.home:focus b{font-size:1em}
+.brand.home:hover i,.brand.home:focus i{max-width:8em;opacity:1}
+@media (prefers-reduced-motion:reduce){.brand.home *{transition:none!important}}
 header nav{display:flex;gap:.25rem;margin-left:auto}
 header nav a{padding:.625rem .875rem;color:var(--muted)}
 header nav a:hover{color:var(--cream)}
@@ -219,8 +228,11 @@ aside{grid-area:side;width:20rem;border-left:1px solid var(--line);display:flex;
 .findlist .none{cursor:default;color:var(--muted)}
 
 /* Credits and licences */
-.home-foot { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: 22px clamp(1rem,3vw,2.5rem) 28px; }
-.home-foot .byline { font-family: var(--brand-font); color: var(--title); font-size: clamp(1.25rem,1.8vw,1.6rem); line-height: 1.7; letter-spacing: .03em; }
+.home-foot { display: flex; align-items: center; justify-content: flex-end; gap: 1rem; flex-wrap: wrap; padding: 22px clamp(1rem,3vw,2.5rem) 28px; }
+header .author { margin-left: auto; align-self: flex-start; padding-top: .45rem; display: flex; flex-direction: column; align-items: flex-end; gap: .5rem; }
+.author .linkedin { color: var(--muted); display: inline-flex; padding: .25rem; margin-right: -.25rem; }
+.author .linkedin:hover, .author .linkedin:focus-visible { color: #0a66c2; }
+header .byline { font-family: var(--brand-font); color: var(--title); font-size: clamp(.8rem,1vw,.95rem); letter-spacing: .03em; white-space: nowrap; }
 .home-foot a { color: var(--muted, #9a9a9a); font-size: 14px; }
 .credits { max-width: 860px; margin: 0 auto; padding: 0 24px 64px; line-height: 1.55; }
 .credits .top { padding: 16px 0; }
