@@ -1,7 +1,7 @@
 /* Wordmark font: Russo One by Jovanny Lemonad, SIL Open Font License 1.1 (public/fonts/RussoOne-OFL.txt). */
 @font-face{font-family:"Russo One";src:url("/fonts/RussoOne-Regular.ttf") format("truetype");font-display:swap}
 /* Name font: Reospec by Garismantra, licensed to Dr Harsh Kalode for this personal, non-commercial site. */
-@font-face{font-family:"Reospec";src:url("/fonts/Reospec-Regular.otf") format("opentype");font-display:swap}
+@font-face{font-family:"Reospec";src:url("/fonts/Reospec-Regular.otf") format("opentype");font-display:block}
 :root{
   --black:#000; --ink:#05060d; --line:#2a2026;
   --cream:#ecd2b4; --muted:#ad9688; --title:#f4f1ea;
