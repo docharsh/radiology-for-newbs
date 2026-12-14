@@ -1,0 +1,115 @@
+{
+ "modality": "ct",
+ "normality": "A 40-year-old scanned after major trauma. The dataset lists this scan as having no pathology. The dataset resampled it to 1.5 mm, so it is softer than a hospital original.",
+ "credits": [
+  {
+   "what": "Images and outlines",
+   "text": "TotalSegmentator dataset v2.0.1, subject s0790 (Wasserthal and colleagues, University Hospital Basel). Trimmed and repacked for the web.",
+   "licence": "CC BY 4.0",
+   "url": "https://doi.org/10.5281/zenodo.10047292"
+  }
+ ],
+ "scan": {
+  "Scanner": "Siemens Somatom Force",
+  "Tube voltage": "100 kVp"
+ },
+ "contrast": "Iodinated contrast into a vein. Arteries and veins are both bright.",
+ "region": "spine",
+ "title": "Normal whole spine",
+ "summary": "Every vertebra from C1 to the sacrum is named. Open it in the sagittal plane to check alignment.",
+ "presets": [
+  "bone",
+  "soft"
+ ],
+ "plane": "sagittal",
+ "levels": [
+  {
+   "name": "Atlas and axis",
+   "z": 700,
+   "note": "The space between the front arch of C1 and the dens is normally no more than 3 mm in an adult.",
+   "focus": [
+    "C1 vertebra",
+    "C2 vertebra",
+    "Spinal cord"
+   ]
+  },
+  {
+   "name": "Mid cervical spine",
+   "z": 657,
+   "note": "Check the facet joints on both sides. A facet that has lost its partner is a dislocation until proved otherwise.",
+   "focus": [
+    "C4 vertebra",
+    "C5 vertebra",
+    "Spinal cord"
+   ]
+  },
+  {
+   "name": "Cervicothoracic junction",
+   "z": 608,
+   "note": "This is the level most often hidden on an X-ray, and a common reason to ask for CT.",
+   "focus": [
+    "C7 vertebra",
+    "T1 vertebra"
+   ]
+  },
+  {
+   "name": "Mid thoracic spine",
+   "z": 500,
+   "note": "Each rib joins two vertebral bodies at most levels. Use the first rib or the sacrum to count levels.",
+   "focus": [
+    "T6 vertebra",
+    "Spinal cord"
+   ]
+  },
+  {
+   "name": "Thoracolumbar junction",
+   "z": 345,
+   "note": "The stiff thoracic spine meets the mobile lumbar spine here, so it is a common site for burst fractures. Check the back wall of each body.",
+   "focus": [
+    "T12 vertebra",
+    "L1 vertebra"
+   ]
+  },
+  {
+   "name": "Mid lumbar spine",
+   "z": 257,
+   "note": "Compare the height of each disc space on the sagittal view.",
+   "focus": [
+    "L3 vertebra"
+   ]
+  },
+  {
+   "name": "Lumbosacral junction",
+   "z": 180,
+   "note": "Look at the pars on each side of L5 for a defect. Count from here as well as from the top, because transitional vertebrae are common.",
+   "focus": [
+    "L5 vertebra",
+    "S1 vertebra",
+    "Sacrum"
+   ]
+  }
+ ],
+ "source": {
+  "series": [
+   {
+    "id": "ce",
+    "name": "With contrast",
+    "path": "totalseg/s0790/ct.nii.gz",
+    "preset": "bone"
+   }
+  ],
+  "totalseg": "s0790",
+  "labels_by": "TotalSegmentator dataset outlines, made by software and corrected by the dataset's authors.",
+  "z": [
+   95,
+   720
+  ],
+  "box": [
+   85,
+   206,
+   100,
+   255
+  ],
+  "keep": "vertebra|Spinal|Sacrum|rib$|Skull|Trachea|Aorta|Oesophagus|erector|iliopsoas"
+ }
+}

@@ -1,0 +1,79 @@
+{
+"modality": "ct",
+"region": "abdomen",
+"title": "Contrast phases of the abdomen",
+"summary": "One patient scanned three times: before contrast, in the late arterial phase and five minutes later, on one linked grid.",
+"source": {
+"series": [
+{
+"id": "art",
+"name": "Late arterial phase",
+"path": "cect/kits0-art.nii.gz",
+"preset": "soft"
+},
+{
+"id": "plain",
+"name": "Before contrast",
+"path": "cect/kits0-plain.nii.gz",
+"preset": "soft"
+},
+{
+"id": "late",
+"name": "Delayed phase, 5 minutes",
+"path": "cect/kits0-late.nii.gz",
+"preset": "soft"
+}
+]
+},
+"contrast": "Intravenous iodinated contrast. Three scans of the same patient: before contrast, late arterial (about 6 minutes after the plain scan, timed to the aorta) and delayed (5 minutes after that). The series selector switches phase at the same slice.",
+"normality": "C4KC-KiTS patient KiTS-00000. This patient has a small tumour at the back of the right kidney lower pole (see the Renal tumour case); everything shown in the key slices here is normal. The patient breathed differently on each scan, so organs can sit a centimetre or two higher or lower between phases.",
+"presets": [
+"soft",
+"liver",
+"bone"
+],
+"levels": [
+{
+"name": "Arterial: upper abdomen",
+"z": -730,
+"series": "art",
+"note": "The aorta is as bright as bone. The liver has barely started to enhance, and the spleen can look patchy. That patchiness is normal in this phase.",
+"mark": "V:Aorta 0,-145; O:Liver -110,-150; O:Gallbladder -75,-188; O:Left kidney, upper pole 30,-110; O:Spleen 85,-105"
+},
+{
+"name": "Arterial: kidneys",
+"z": -770,
+"series": "art",
+"note": "The renal cortex is bright and the medullary pyramids are dark: the corticomedullary phase. A renal mass can hide in the dark medulla here, so always check a later phase too.",
+"mark": "V:Aorta -5,-145; O:Right kidney, bright cortex -88,-112; O:Left kidney 75,-105"
+},
+{
+"name": "Delayed: kidneys",
+"z": -790,
+"series": "late",
+"note": "Five minutes later the kidneys are evenly bright and contrast is being excreted into the renal pelvis. This is where urothelial tumours and leaks show.",
+"mark": "O:Right kidney -60,-115; O:Left kidney 72,-105; O:Contrast in the left renal pelvis 60,-110"
+},
+{
+"name": "Before contrast",
+"z": -800,
+"series": "plain",
+"note": "Without contrast the aorta, kidneys and liver are all a similar grey. Place an HU region in each organ here, then switch phase and measure again: the difference is the enhancement.",
+"mark": "V:Aorta -5,-163; O:Right kidney -70,-115; O:Left kidney 65,-115; O:Liver -130,-140"
+}
+],
+"findings": "Before contrast: blood, liver, spleen and kidneys are all mid-grey (about 30 to 60 HU). Late arterial: the aorta and its branches are very bright, the renal cortex is bright while the medulla stays darker (corticomedullary phase), the spleen can look mottled, and the liver has only begun to brighten. Delayed: the kidneys are evenly bright and contrast fills the collecting systems.",
+"signs": [
+"Name the phase before you read: look at the aorta, the portal vein and the kidneys.",
+"Plain: aorta about the same as muscle. Use it for calcium, stones, fresh blood (60 to 80 HU) and as the baseline for enhancement.",
+"Arterial (20 to 35 s): bright aorta, corticomedullary kidneys, patchy spleen, little portal vein contrast. Best for hypervascular tumours (HCC, neuroendocrine, renal cell carcinoma) and active bleeding.",
+"Portal venous (60 to 70 s): liver at its brightest, portal and hepatic veins filled, kidneys evenly enhancing (nephrographic). The standard phase for most abdominal CT.",
+"Delayed or excretory (3 to 10 min): contrast in the calyces, pelvis and ureters. Shows washout of HCC, urothelial tumours and ureteric injury.",
+"A patchy spleen in the arterial phase is normal. Do not call it infarcts or a laceration unless it persists in a later phase.",
+"Enhancement = HU after contrast minus HU before. More than 20 HU in a renal mass means it enhances."
+],
+"report": "Triphasic CT abdomen: normal enhancement of the liver, spleen, pancreas and kidneys in each phase. Normal corticomedullary differentiation in the arterial phase and normal excretion into both collecting systems on delayed images.",
+"scan": {
+"Phases": "Plain 5 mm, late arterial 0.5 mm, delayed 3 mm, resampled to 2.5 mm on one grid"
+}
+}

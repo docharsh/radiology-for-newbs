@@ -1,0 +1,27 @@
+{
+ "modality": "ct", "region": "headneck", "kind": "normal",
+ "title": "Normal CT paranasal sinuses",
+ "summary": "Thin bone-kernel CT of clear sinuses: the four sinus groups, the turbinates and the ostiomeatal complex that drains them.",
+ "source": {"series": [{"id": "pns", "name": "Bone kernel, 0.63 mm", "path": "bleeds/dcm/298/CQ500CT298 CQ500CT298/Unknown Study/CT Thin Bone", "preset": "sinus"}], "z": [-40, 45], "box": [128, 384, 60, 284]},
+ "presets": ["sinus", "bone", "soft"],
+ "slab": 0,
+ "contrast": "None. Sinus CT is read in a wide bone window on thin slices, mostly in the coronal plane, the view an endoscopic surgeon works in.",
+ "normality": "From a head CT in the CQ500 study. Three radiologists read the scan and none reported a bleed, fracture or mass effect. They were not asked about the sinuses, so the reading of the sinuses here is ours: all are clear.",
+ "findings": "The maxillary, ethmoid, frontal and sphenoid sinuses are clear, with thin smooth walls and no mucosal thickening or fluid. Both ostiomeatal complexes are open: the uncinate process, ethmoid infundibulum and middle meatus contain air. The nasal septum is near the midline. The turbinates are normal in size. The lamina papyracea, cribriform plate and skull base are intact.",
+ "signs": [
+  "Read sinus CT coronally, front to back, as the surgeon sees it: frontal sinus and recess, anterior ethmoids and ostiomeatal complex, posterior ethmoids, then the sphenoid.",
+  "The ostiomeatal complex is the shared drain of the maxillary, frontal and anterior ethmoid sinuses: maxillary ostium, ethmoid infundibulum, uncinate process, hiatus semilunaris and middle meatus. A small block here obstructs three sinuses.",
+  "The posterior ethmoid cells drain to the superior meatus and the sphenoid sinus to the sphenoethmoidal recess; the nasolacrimal duct opens into the inferior meatus.",
+  "Report the variants a surgeon needs: concha bullosa, septal deviation, Haller and Onodi cells, a low cribriform plate (Keros type) and dehiscence of the lamina papyracea.",
+  "Normal sinus walls are thin and smooth. Thick sclerotic walls mean long-standing inflammation; thin, bowed or eroded walls point to an expanding or destructive mass."
+ ],
+ "report": "CT paranasal sinuses: maxillary, ethmoid, frontal and sphenoid sinuses clear. Ostiomeatal complexes patent bilaterally. Nasal septum midline. Turbinates normal. Lamina papyracea and skull base intact. No variant anatomy of surgical importance. Conclusion: normal sinus CT.",
+ "scan": {"Kernel": "Bone (sharp)", "Tube voltage": "140 kVp"},
+ "credits": [{"what": "Images", "text": "CQ500 dataset by qure.ai, scan CQ500-CT-298 (Chilamkurthy and colleagues, Lancet 2018). Thin bone series, trimmed to the sinuses and packed for the web. Under the CQ500 licence this case may only be used for non-commercial purposes and is shared under the same licence.", "licence": "CC BY-NC-SA 4.0", "url": "http://headctstudy.qure.ai/dataset"}],
+ "levels": [
+  {"name": "Ostiomeatal complex", "z": -76, "plane": "coronal", "preset": "sinus", "note": "The key coronal slice. Air runs from the maxillary sinus up through the ethmoid infundibulum, lateral to the uncinate process, into the middle meatus under the middle turbinate. This channel is the ostiomeatal complex.", "mark": "O:Maxillary sinus -32,-10; O:Ethmoid infundibulum -17.2,7.8; B:Uncinate process -15,4; O:Middle meatus -13,-2; O:Middle turbinate -9,0; B:Lamina papyracea -19.5,12"},
+  {"name": "Maxillary sinuses and nasal cavity", "z": -10, "preset": "sinus", "note": "Axially the two maxillary sinuses sit either side of the nasal cavity. The inferior turbinates hang from the lateral nasal walls; the nasopharynx lies behind. Compare both sides for wall thickness and mucosa.", "mark": "O:Right maxillary sinus -35.7,-79; O:Left maxillary sinus 30,-79; B:Nasal septum -3.6,-78; O:Inferior turbinate -13.6,-79; O:Nasopharynx -7,-45"},
+  {"name": "Ethmoid and sphenoid sinuses", "z": 12, "preset": "sinus", "note": "Between the orbits lie the ethmoid air cells, separated from the orbit only by the paper-thin lamina papyracea. Anterior cells drain to the middle meatus, posterior cells to the superior meatus. The sphenoid sinus sits behind, under the pituitary fossa.", "mark": "O:Anterior ethmoid cells -8.6,-92; O:Posterior ethmoid cells -14.3,-72; O:Sphenoid sinus 4.3,-58; B:Lamina papyracea, axial -16.9,-79"},
+  {"name": "Frontal sinuses", "z": 28, "preset": "sinus", "note": "The frontal sinuses sit in the frontal bone above the orbits, often unequal in size. Each drains down through the frontal recess into the front of the middle meatus: open the sagittal plane to follow it.", "mark": "O:Right frontal sinus -11.4,-112; O:Left frontal sinus 15.7,-110"}
+ ]
+}

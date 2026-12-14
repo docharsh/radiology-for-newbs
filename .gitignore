@@ -1,0 +1,37 @@
+# Dependencies and builds
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.pyc
+*.tsbuildinfo
+
+# Large scan and case files (served from Cloudflare, not kept in git)
+data/raw/
+data/labels/
+data/ready/
+public/cases/**/*.bin
+public/cases/**/*.jpg
+public/cases/**/*.png
+*.nii
+*.nii.gz
+*.dcm
+*.zip
+
+# Screenshots and social media
+linkedin/
+screenshots/
+/*.png
+
+# Wrangler, secrets and credentials
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
+*.pem
+*.key
+
+# Licensed fonts (personal-use licence, not for redistribution)
+public/fonts/Reospec*
+public/fonts/Kabisat*

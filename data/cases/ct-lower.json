@@ -1,0 +1,86 @@
+{
+ "modality": "ct",
+ "region": "lower",
+ "title": "Normal knee, leg, ankle and foot",
+ "summary": "Both legs from just above the knee to the toes at 1 mm, without contrast. Best for bones, joints and tendons.",
+ "presets": [
+  "bone",
+  "soft"
+ ],
+ "credits": [
+  {
+   "what": "Images",
+   "text": "Courtesy of the U.S. National Library of Medicine, Visible Human Project, female CT. Trimmed and repacked for the web.",
+   "licence": "NLM Terms and Conditions (2019)",
+   "url": "https://www.nlm.nih.gov/research/visible/visible_human.html"
+  }
+ ],
+ "normality": "This is a body donated to the Visible Human Project, scanned after death. The bones and muscles look as they would in life, but the vessels are hard to see.",
+ "contrast": "None.",
+ "source": {
+  "series": [
+   {
+    "id": "ct",
+    "name": "Without contrast",
+    "path": "vhf-legs",
+    "preset": "bone"
+   }
+  ],
+  "z": [
+   -830,
+   -216
+  ]
+ },
+ "levels": [
+  {
+   "name": "Femoral condyles and patella",
+   "z": -312,
+   "note": "Check the outline of each condyle and the space behind the patella.",
+   "mark": "B:Right patella -88,-37; B:Left patella 70,-47; B:Right lateral femoral condyle -92,8; B:Right medial femoral condyle -50,10; B:Left medial femoral condyle 45,12; B:Left lateral femoral condyle 90,12",
+   "focus": []
+  },
+  {
+   "name": "Tibial plateau",
+   "z": -352,
+   "note": "A plateau fracture can be almost invisible on an X-ray. Measure any step on the coronal and sagittal views.",
+   "mark": "B:Right tibia -75,8; B:Left tibia 70,2; M:Right gastrocnemius, lateral head -88,60; M:Right gastrocnemius, medial head -48,58; M:Left gastrocnemius, medial head 48,48; M:Left gastrocnemius, lateral head 85,50",
+   "focus": []
+  },
+  {
+   "name": "Mid calf",
+   "z": -450,
+   "note": "The leg has four muscle compartments. Compare their size and density with the other side.",
+   "mark": "B:Right tibia -70,17; B:Left tibia 66,3; B:Right fibula -88,56; B:Left fibula 89,39; M:Right tibialis anterior -98,25; M:Left tibialis anterior 93,10; M:Right soleus -65,75; M:Left soleus 60,60; M:Right gastrocnemius, medial head -30,55; M:Left gastrocnemius, medial head 27,45",
+   "focus": [],
+   "preset": "soft"
+  },
+  {
+   "name": "Distal tibia and fibula",
+   "z": -655,
+   "note": "The fibula should sit snugly in its notch. A wide gap suggests a torn syndesmosis.",
+   "mark": "B:Right tibia -45,30; B:Left tibia 40,18; B:Right fibula -60,51; B:Left fibula 60,34; M:Right Achilles tendon -27,75; M:Left Achilles tendon 32,65",
+   "focus": []
+  },
+  {
+   "name": "Ankle joint",
+   "z": -668,
+   "note": "The talus sits between the two malleoli with an even gap all round. The left ankle shows this best at this level.",
+   "mark": "B:Left talus 40,15; B:Left medial malleolus 22,5; B:Left lateral malleolus 60,32; B:Right lateral malleolus -60,51; M:Left Achilles tendon 28,68; M:Right Achilles tendon -27,78",
+   "focus": []
+  },
+  {
+   "name": "Subtalar joint",
+   "z": -690,
+   "note": "Use the sagittal view to follow the joint between the talus and the calcaneus.",
+   "mark": "B:Right talus -43,28; B:Right calcaneus -30,65; B:Left calcaneus 35,50; B:Right lateral malleolus -61,50",
+   "focus": []
+  },
+  {
+   "name": "Midfoot",
+   "z": -720,
+   "note": "Look for small avulsion fractures at the front of the calcaneus.",
+   "mark": "B:Right navicular -40,3; B:Right calcaneus -20,73; B:Left cuboid 42,6; B:Left calcaneus 38,30",
+   "focus": []
+  }
+ ]
+}

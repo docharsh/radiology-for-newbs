@@ -1,0 +1,74 @@
+{
+ "modality": "ct",
+ "region": "upper",
+ "title": "Normal forearm, wrist and hand",
+ "summary": "The left hand, resting on the abdomen during a body scan. Spacing is 1.5 mm, so use it for orientation, not fine detail.",
+ "presets": [
+  "bone",
+  "soft"
+ ],
+ "normality": "A 40-year-old scanned after major trauma. The dataset lists this scan as having no pathology. Both elbows lie outside the scanned area.",
+ "credits": [
+  {
+   "what": "Images and outlines",
+   "text": "TotalSegmentator dataset v2.0.1, subject s0790 (Wasserthal and colleagues, University Hospital Basel). Trimmed and repacked for the web.",
+   "licence": "CC BY 4.0",
+   "url": "https://doi.org/10.5281/zenodo.10047292"
+  }
+ ],
+ "scan": {
+  "Scanner": "Siemens Somatom Force",
+  "Tube voltage": "100 kVp"
+ },
+ "contrast": "Iodinated contrast into a vein.",
+ "source": {
+  "series": [
+   {
+    "id": "ct",
+    "name": "With contrast",
+    "path": "totalseg/s0790/ct.nii.gz",
+    "preset": "bone"
+   }
+  ],
+  "z": [
+   180,
+   330
+  ],
+  "box": [
+   145,
+   291,
+   45,
+   130
+  ]
+ },
+ "levels": [
+  {
+   "name": "Forearm",
+   "z": 290,
+   "note": "The forearm crosses the slice at an angle, so the two bones look oval. Use three planes to follow each one.",
+   "mark": "B:Left radius 130,-228; B:Left ulna 200,-185",
+   "focus": []
+  },
+  {
+   "name": "Distal radius",
+   "z": 275,
+   "note": "Run your eye round the cortex. A small step is often the only sign of a fracture.",
+   "mark": "B:Left radius 110,-249; B:Left ulna 177,-202",
+   "focus": []
+  },
+  {
+   "name": "First row of carpal bones",
+   "z": 262,
+   "note": "The scaphoid lies on the thumb side and the lunate beside it. A dedicated wrist CT is angled along the scaphoid.",
+   "mark": "B:Left scaphoid 96,-255; B:Left lunate 113,-245; B:Left ulna 148,-228",
+   "focus": []
+  },
+  {
+   "name": "Metacarpal bases",
+   "z": 248,
+   "note": "The bones fan out from here. Scroll down to follow each finger.",
+   "mark": "B:Left first metacarpal 38,-253; B:Left second metacarpal 72,-260",
+   "focus": []
+  }
+ ]
+}

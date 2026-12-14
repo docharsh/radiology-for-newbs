@@ -1,0 +1,78 @@
+{
+ "modality": "ct",
+ "region": "upper",
+ "title": "Normal shoulders",
+ "summary": "Both shoulders with contrast, from the acromion to the upper arm.",
+ "presets": [
+  "bone",
+  "soft"
+ ],
+ "normality": "A 40-year-old scanned after major trauma. The dataset lists this scan as having no pathology. Both elbows lie outside the scanned area.",
+ "credits": [
+  {
+   "what": "Images and outlines",
+   "text": "TotalSegmentator dataset v2.0.1, subject s0790 (Wasserthal and colleagues, University Hospital Basel). Trimmed and repacked for the web.",
+   "licence": "CC BY 4.0",
+   "url": "https://doi.org/10.5281/zenodo.10047292"
+  }
+ ],
+ "scan": {
+  "Scanner": "Siemens Somatom Force",
+  "Tube voltage": "100 kVp"
+ },
+ "contrast": "Iodinated contrast into a vein.",
+ "source": {
+  "series": [
+   {
+    "id": "ct",
+    "name": "With contrast",
+    "path": "totalseg/s0790/ct.nii.gz",
+    "preset": "bone"
+   }
+  ],
+  "totalseg": "s0790",
+  "labels_by": "TotalSegmentator dataset outlines, made by software and corrected by the dataset's authors. Other names were placed by hand.",
+  "z": [
+   460,
+   645
+  ],
+  "box": [
+   0,
+   291,
+   80,
+   240
+  ]
+ },
+ "levels": [
+  {
+   "name": "Acromion and clavicle",
+   "z": 600,
+   "note": "Follow the clavicle out to the acromion and compare the two joints. The supraspinatus passes under this arch.",
+   "mark": "M:Right deltoid -175,-146; M:Right supraspinatus -135,-120",
+   "focus": [
+    "Right clavicle",
+    "Right scapula"
+   ]
+  },
+  {
+   "name": "Shoulder joint",
+   "z": 580,
+   "note": "The humeral head should face the glenoid. In a posterior dislocation it sits behind it, which is easy to miss on a front-view X-ray.",
+   "mark": "B:Right glenoid -138,-122; M:Right deltoid -192,-130; M:Right infraspinatus -155,-95; M:Right subscapularis -105,-110",
+   "focus": [
+    "Right humerus"
+   ]
+  },
+  {
+   "name": "Upper arm and armpit",
+   "z": 500,
+   "note": "The vessels and nerves run on the inner side of the upper arm.",
+   "mark": "M:Right biceps and coracobrachialis -180,-146; M:Right triceps -195,-100; V:Right brachial vessels -165,-128; M:Right pectoralis major -110,-178",
+   "focus": [
+    "Right humerus",
+    "Right scapula"
+   ],
+   "preset": "soft"
+  }
+ ]
+}

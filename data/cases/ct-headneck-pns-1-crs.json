@@ -1,0 +1,92 @@
+{
+ "modality": "ct",
+ "region": "headneck",
+ "kind": "pathology",
+ "finding": "Sinusitis",
+ "title": "Mucosal thickening of both maxillary sinuses",
+ "summary": "Thick mucosa lines both maxillary sinuses, worse on the right, the commonest finding on sinus CT and the pattern of chronic rhinosinusitis.",
+ "source": {
+  "series": [
+   {
+    "id": "ct",
+    "name": "Sinus CT, 1.5 mm",
+    "path": "pns/nasalseg-p004.nii.gz",
+    "preset": "sinus"
+   }
+  ],
+  "box": [
+   0,
+   124,
+   0,
+   178
+  ],
+  "labelfile": {
+   "path": "nasalseg-p004.nii.gz",
+   "names": {
+    "1": [
+     "Air in right maxillary sinus",
+     "Findings"
+    ],
+    "2": [
+     "Air in left maxillary sinus",
+     "Findings"
+    ],
+    "3": [
+     "Right nasal cavity",
+     "Organs"
+    ],
+    "4": [
+     "Left nasal cavity",
+     "Organs"
+    ],
+    "5": [
+     "Nasopharynx",
+     "Organs"
+    ]
+   }
+  },
+  "labels_by": "Air-space outlines: NasalSeg, drawn by its authors (Zhang and colleagues, Scientific Data 2024)."
+ },
+ "presets": [
+  "sinus",
+  "soft",
+  "bone"
+ ],
+ "slab": 0,
+ "contrast": "None. 1.5 mm slices cropped to the nose and maxillary sinuses by the dataset, which also blanked the eyes to protect identity.",
+ "normality": "Scan P004 of the NasalSeg dataset, collected for teaching computers to outline the nasal cavity and sinuses. The dataset does not give a diagnosis for this scan, so treat the reading here as a teaching draft until a radiologist confirms it.",
+ "findings": "Both maxillary sinuses are lined by thick soft-tissue mucosa, worse on the right, where only a small central pocket of air remains. On the left the thickening is moderate and mostly along the floor and walls. There is no air-fluid level and no bubbly secretions. The sinus walls are intact, with no expansion or erosion. The nasal cavities and nasopharynx are clear.",
+ "signs": [
+  "Mucosal thickening is soft tissue lining the sinus wall with air in the centre. Measure it at its thickest; a few millimetres is common in people without symptoms.",
+  "Thickening alone does not make the diagnosis: chronic rhinosinusitis is a clinical diagnosis, and CT shows how much of the sinuses is involved and where they are blocked.",
+  "Score the disease if your service uses Lund-Mackay: each sinus 0 for clear, 1 for partial, 2 for complete opacification, and each ostiomeatal complex 0 or 2.",
+  "An air-fluid level or bubbly secretions point to acute sinusitis rather than chronic thickening.",
+  "Look at the walls: thickened sclerotic bone fits long-standing inflammation, while erosion needs a search for tumour or invasive fungal disease."
+ ],
+ "report": "CT paranasal sinuses (limited field): circumferential mucosal thickening of both maxillary sinuses, more marked on the right, where only a small central air space remains. No air-fluid level. No bony expansion or erosion. Nasal cavities and nasopharynx clear. Conclusion: bilateral maxillary mucosal disease, in keeping with chronic rhinosinusitis in the right clinical setting.",
+ "credits": [
+  {
+   "what": "Images and outlines",
+   "text": "NasalSeg dataset (Zhang and colleagues, Scientific Data 2024), scan P004. Converted and packed for the web.",
+   "licence": "CC BY 4.0",
+   "url": "https://doi.org/10.5281/zenodo.13893419"
+  }
+ ],
+ "levels": [
+  {
+   "name": "Coronal: both maxillary sinuses",
+   "z": -285,
+   "plane": "coronal",
+   "preset": "sinus",
+   "note": "Compare the two maxillary sinuses. On the right, grey mucosa fills most of the sinus and only a small pocket of air remains. On the left the mucosa is thickened mostly along the floor.",
+   "mark": "F:Thick mucosa, right maxillary sinus -131.3,-544.5; F:Small remaining air space -135,-536; F:Mucosal thickening along the left floor -88.4,-546; O:Air in the left maxillary sinus -88.4,-534.7"
+  },
+  {
+   "name": "Axial: lining, not fluid",
+   "z": -538,
+   "preset": "sinus",
+   "note": "The soft tissue lines the walls and the air sits in the middle, without a flat fluid level. Turn on the outlines: the air spaces the dataset drew show how much smaller the right sinus air is than the left. The sinus walls are thin and intact, without expansion or erosion.",
+   "mark": "F:Thick mucosa on the posterior wall -135,-272; F:Remaining air, right -135.4,-283.2; O:Left maxillary sinus, mostly clear -87.8,-283"
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "modality": "ct",
+ "region": "headneck",
+ "title": "Normal head and neck CT angiogram",
+ "summary": "Contrast study from the top of the skull to the thoracic inlet, at 0.6 mm between slices.",
+ "source": {
+  "series": [
+   {
+    "id": "ct",
+    "name": "With contrast",
+    "path": "cta141/141",
+    "preset": "soft"
+   }
+  ],
+  "z": [
+   -690,
+   -400
+  ],
+  "step": 2,
+  "box": [
+   70,
+   460,
+   0,
+   463
+  ]
+ },
+ "contrast": "Iodinated contrast timed for the arteries. In this scan the jugular veins are filling too, so tell them apart by position and shape.",
+ "normality": "A 33-year-old from a study of brain aneurysms, in the group without an aneurysm. The dataset does not state that everything else is normal.",
+ "presets": [
+  "soft",
+  "angio",
+  "bone",
+  "brain"
+ ],
+ "scan": {
+  "Scanner": "Toshiba"
+ },
+ "credits": [
+  {
+   "what": "Images",
+   "text": "Head and neck CT angiography dataset, case 141, Zenodo record 15697196. Pairs of slices averaged, trimmed and repacked for the web.",
+   "licence": "CC BY 4.0",
+   "url": "https://doi.org/10.5281/zenodo.15697196"
+  }
+ ],
+ "levels": [
+  {
+   "name": "Middle cerebral arteries",
+   "z": -506,
+   "note": "The head is tilted, so the two sides are not at the same level. Compare the first segment of each middle cerebral artery for a missing branch. Thick slabs help.",
+   "mark": "V:Right middle cerebral artery -36,-75; V:Left middle cerebral artery 19,-78",
+   "focus": [],
+   "preset": "angio"
+  },
+  {
+   "name": "Orbits and petrous carotid",
+   "z": -525,
+   "note": "The basilar artery runs up in front of the brainstem. The left carotid crosses the petrous bone at this level.",
+   "mark": "O:Right globe -42,-118; O:Left globe 17,-120; O:Ethmoid air cells -12,-112; O:Sphenoid sinus -10,-78; V:Basilar artery -2,-53; V:Left internal carotid artery, petrous part 15,-62; V:Right sigmoid sinus -56,-20; O:Right temporal lobe -42,-75; O:Cerebellum -20,-8",
+   "focus": []
+  },
+  {
+   "name": "Nasopharynx",
+   "z": -545,
+   "note": "Compare the two sides of the nasopharynx. Loss of the fat beside it can be the first sign of a tumour.",
+   "mark": "O:Right maxillary sinus -32,-105; O:Left maxillary sinus 18,-105; O:Nasopharynx -8,-70; V:Right internal carotid artery -26,-48; V:Left internal carotid artery 19,-49; V:Right internal jugular vein -38,-40; V:Left internal jugular vein 29,-44; M:Right lateral pterygoid -40,-71; M:Left lateral pterygoid 27,-75; B:Right mandibular condyle -55,-54; O:Left parotid gland 56,-52",
+   "focus": []
+  },
+  {
+   "name": "Oropharynx",
+   "z": -575,
+   "note": "The carotid space lies behind the parapharyngeal fat. The internal jugular vein sits behind and to the side of the arteries.",
+   "mark": "O:Tongue -5,-95; O:Oropharynx 2,-54; V:Right internal jugular vein -35,-34; V:Left internal jugular vein 32,-39; V:Right vertebral artery -15,-31; V:Left vertebral artery 15,-34; O:Spinal cord 0,-22; M:Right medial pterygoid -34,-58",
+   "focus": []
+  },
+  {
+   "name": "Above the carotid bifurcation",
+   "z": -605,
+   "note": "The external carotid lies in front and gives off branches. The internal carotid lies behind and has no branches in the neck.",
+   "mark": "V:Right internal carotid artery -29,-38; V:Right external carotid artery -26,-44; V:Left internal carotid artery 28,-43; V:Left external carotid artery 25,-48; V:Right internal jugular vein -37,-31; V:Left internal jugular vein 35,-36; O:Right submandibular gland -35,-51; O:Left submandibular gland 29,-58; O:Pharynx 3,-46; O:Base of tongue 0,-68; M:Left sternocleidomastoid 43,-42",
+   "focus": []
+  },
+  {
+   "name": "Supraglottic larynx",
+   "z": -622,
+   "note": "The piriform sinuses sit either side of the aryepiglottic folds. One that does not fill with air may just be collapsed, or may hide a tumour.",
+   "mark": "O:Laryngeal vestibule 0,-56; O:Right piriform sinus -12,-46; O:Left piriform sinus 13,-46; V:Right common carotid artery -26,-42; V:Left common carotid artery 26,-43; V:Right internal jugular vein -35,-33; V:Left internal jugular vein 35,-35; M:Right digastric, anterior belly -13,-84; M:Left digastric, anterior belly 9,-84",
+   "focus": []
+  },
+  {
+   "name": "Glottis",
+   "z": -636,
+   "note": "The airway narrows to a slit at the level of the vocal folds. Compare the position of the two folds.",
+   "mark": "O:Glottic airway 1,-54; O:Right vocal fold -6,-55; O:Left vocal fold 8,-53; B:Right thyroid cartilage -13,-46; B:Left thyroid cartilage 16,-48; V:Right common carotid artery -23,-41; V:Left common carotid artery 24,-41; V:Right internal jugular vein -34,-36; V:Left internal jugular vein 34,-36",
+   "focus": []
+  },
+  {
+   "name": "Upper thyroid lobes",
+   "z": -648,
+   "note": "The thyroid is naturally dense because it holds iodine. It should be even throughout.",
+   "mark": "O:Right thyroid lobe -15,-44; O:Left thyroid lobe 17,-42; O:Subglottic airway 1,-50; V:Right common carotid artery -20,-38; V:Left common carotid artery 23,-38; V:Right internal jugular vein -32,-37; V:Left internal jugular vein 35,-36; V:Right vertebral artery -20,-26; V:Left vertebral artery 20,-23",
+   "focus": []
+  },
+  {
+   "name": "Thyroid isthmus",
+   "z": -664,
+   "note": "The isthmus crosses in front of the trachea. The oesophagus lies behind it, slightly to the left.",
+   "mark": "O:Thyroid isthmus 2,-53; O:Right thyroid lobe -12,-43; O:Left thyroid lobe 14,-39; O:Trachea 2,-42; O:Oesophagus 4,-29; V:Right common carotid artery -15,-36; V:Left common carotid artery 22,-36; V:Right internal jugular vein -29,-39; V:Left internal jugular vein 37,-35; M:Right anterior scalene -38,-27",
+   "focus": []
+  },
+  {
+   "name": "Thoracic inlet",
+   "z": -681,
+   "note": "The lung apices are part of every neck scan. Check them on the lung window.",
+   "mark": "O:Trachea 1,-32; O:Oesophagus 5,-18; V:Right common carotid artery -14,-37; V:Left common carotid artery 18,-33; V:Right internal jugular vein -27,-40; V:Left internal jugular vein 30,-38; V:Right subclavian artery -30,-23; V:Left subclavian artery 25,-19; O:Right lung apex -35,5; O:Left lung apex 38,5",
+   "focus": [],
+   "preset": "soft"
+  }
+ ]
+}

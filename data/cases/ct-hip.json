@@ -1,0 +1,96 @@
+{
+ "modality": "ct",
+ "region": "lower",
+ "title": "Normal hips and thighs",
+ "summary": "Both legs with contrast, from the hip joints to the femoral condyles.",
+ "presets": [
+  "soft",
+  "bone"
+ ],
+ "credits": [
+  {
+   "what": "Images and outlines",
+   "text": "TotalSegmentator dataset v2.0.1, subject s0685 (Wasserthal and colleagues, University Hospital Basel). Trimmed and repacked for the web.",
+   "licence": "CC BY 4.0",
+   "url": "https://doi.org/10.5281/zenodo.10047292"
+  }
+ ],
+ "scan": {
+  "Scanner": "Siemens Somatom Definition Flash",
+  "Tube voltage": "80 kVp"
+ },
+ "normality": "A 47-year-old. The dataset lists this scan as having no pathology, and nothing abnormal was seen in the slices looked at while building this case. Slices are 1.5 mm.",
+ "contrast": "Iodinated contrast into a vein. The vessels are only moderately bright.",
+ "source": {
+  "series": [
+   {
+    "id": "ce",
+    "name": "With contrast",
+    "path": "totalseg/s0685/ct.nii.gz",
+    "preset": "soft"
+   }
+  ],
+  "totalseg": "s0685",
+  "keep": "^(?!.*iliac (artery|vein))",
+  "labels_by": "TotalSegmentator dataset outlines, made by software and corrected by the dataset's authors. Other names were placed by hand.",
+  "z": [
+   546,
+   1010
+  ]
+ },
+ "levels": [
+  {
+   "name": "Hip joints",
+   "z": 985,
+   "note": "Compare the joint spaces. Fluid in a hip shows as a bulge in front of the femoral neck.",
+   "mark": "V:Right femoral vessels -58,-221; V:Left femoral vessels 62,-215; M:Left obturator internus 37,-150; M:Right tensor fasciae latae -145,-215; M:Left tensor fasciae latae 143,-198",
+   "focus": [
+    "Right femur",
+    "Left femur",
+    "Right gluteus maximus"
+   ]
+  },
+  {
+   "name": "Pubic bones and ischium",
+   "z": 945,
+   "note": "The hamstrings arise from the ischial tuberosities, a common site of avulsion in young athletes.",
+   "mark": "V:Right femoral vessels -63,-222; V:Left femoral vessels 76,-213; B:Right ischial tuberosity -63,-128; B:Left ischial tuberosity 53,-122; M:Right pectineus -48,-207; M:Left pectineus 45,-207; M:Right obturator externus -65,-175",
+   "focus": []
+  },
+  {
+   "name": "Upper thigh",
+   "z": 900,
+   "note": "The vessels lie in front, between the quadriceps and the adductors. The sciatic nerve runs behind, in the fat near the hamstrings.",
+   "mark": "V:Right femoral vessels -73,-213; V:Left femoral vessels 86,-205; M:Right adductors -50,-200; M:Left adductors 45,-200; M:Right hamstrings -80,-107; M:Left hamstrings 88,-102; M:Right vastus lateralis -152,-185",
+   "focus": [
+    "Right femur",
+    "Left femur"
+   ]
+  },
+  {
+   "name": "Mid thigh",
+   "z": 800,
+   "note": "Three muscle groups surround the femur: the quadriceps in front, the adductors on the inner side and the hamstrings behind.",
+   "mark": "M:Right quadriceps -110,-230; M:Left quadriceps 135,-215; M:Right gracilis -29,-165; M:Left gracilis 45,-160; M:Right hamstrings -90,-95; M:Left hamstrings 90,-85",
+   "focus": [
+    "Right femur",
+    "Left femur"
+   ]
+  },
+  {
+   "name": "Above the knee",
+   "z": 600,
+   "note": "The popliteal vessels lie in fat behind the femur, which makes them easy to trace here.",
+   "mark": "V:Right popliteal vessels -79,-130; V:Left popliteal vessels 101,-128; M:Right biceps femoris -112,-125; M:Left biceps femoris 130,-122; M:Right semimembranosus -58,-112; M:Left semimembranosus 76,-115; M:Right vastus medialis -30,-180; M:Left vastus medialis 65,-185; M:Right vastus lateralis -115,-182",
+   "focus": []
+  },
+  {
+   "name": "Patella and femoral condyles",
+   "z": 565,
+   "note": "The patella should sit centrally in its groove. Look for a layer of fluid or fat behind it after an injury.",
+   "mark": "B:Right patella -75,-204; B:Left patella 118,-200; B:Right lateral femoral condyle -97,-142; B:Right medial femoral condyle -40,-145; B:Left medial femoral condyle 68,-148; B:Left lateral femoral condyle 122,-140",
+   "focus": [],
+   "preset": "bone"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "modality": "ct", "region": "headneck", "kind": "normal",
+ "title": "Normal CT temporal bone",
+ "summary": "Sub-millimetre bone-kernel CT of both ears: the ossicles, cochlea, vestibule, semicircular canals and facial nerve canal.",
+ "source": {"series": [{"id": "tb", "name": "Temporal bone, 0.21 mm, both sides", "path": "tbone/cq93.nii.gz", "preset": "temporal"}]},
+ "presets": ["temporal", "bone", "soft"],
+ "slab": 0,
+ "contrast": "None. A dedicated temporal bone reconstruction: 0.21 mm pixels, 0.31 mm slice spacing and a sharp bone kernel, made separately for each ear and joined here.",
+ "normality": "From a head CT in the CQ500 study. Three radiologists read the scan and none reported a bleed, fracture or mass effect. They were not asked about the ears, so the reading of the temporal bones here is ours: both look normal, with well aerated middle ears and mastoids.",
+ "findings": "External auditory canals are clear. The middle ear cavities and mastoid air cells are aerated. The ossicles are intact and normally aligned, with the malleus head and incus body forming the ice cream cone in the attic. The scutum is sharp. The cochlea, vestibule and the three semicircular canals are normal in shape and size, with intact otic capsule. The internal auditory canals are symmetric. The facial nerve canal is intact along its course. The tegmen and the sigmoid plate are intact.",
+ "signs": [
+  "Read every temporal bone in the same order: external canal, middle ear and ossicles, inner ear, internal auditory canal, facial nerve canal, then the mastoid, tegmen and vessels.",
+  "Always compare the two sides. Scroll the left ear after the right: most small abnormalities are easier to see as an asymmetry.",
+  "Axially, the malleus head (the ball) sits in front of the incus body (the cone) in the attic: the ice cream cone. A gap or a tilt between them means ossicular dislocation.",
+  "The scutum is the sharp bony spur above the tympanic membrane on coronal images. Blunting or erosion is an early sign of cholesteatoma.",
+  "The lateral semicircular canal is a ring around a bony island next to the attic. Erosion of its wall, a labyrinthine fistula, is a complication of cholesteatoma.",
+  "The facial nerve runs in three segments: labyrinthine, tympanic under the lateral canal, and mastoid, running straight down to the stylomastoid foramen. Name the segment a fracture or a mass reaches."
+ ],
+ "report": "CT temporal bones: external auditory canals clear. Middle ear cavities and mastoid air cells well aerated. Ossicular chains intact and normally aligned. Scutum sharp. Cochlea, vestibule and semicircular canals normal, with intact otic capsule. Internal auditory canals symmetric and normal in calibre. Facial nerve canals intact. Tegmen tympani and sigmoid plates intact. Conclusion: normal temporal bones.",
+ "scan": {"Kernel": "Bone plus (sharp)", "Tube voltage": "120 kVp"},
+ "credits": [{"what": "Images", "text": "CQ500 dataset by qure.ai, scan CQ500-CT-93 (Chilamkurthy and colleagues, Lancet 2018). The right and left temporal bone reconstructions were joined onto one grid, trimmed and packed for the web. Under the CQ500 licence this case may only be used for non-commercial purposes and is shared under the same licence.", "licence": "CC BY-NC-SA 4.0", "url": "http://headctstudy.qure.ai/dataset"}],
+ "levels": [
+  {"name": "External canal and middle ear", "z": 1, "preset": "temporal", "note": "Start low. The external auditory canal leads in to the middle ear cavity. Medial to it the basal turn of the cochlea sits in the dense otic capsule. Scroll across to the left ear and compare.", "mark": "O:External auditory canal -46,-16; O:Middle ear cavity -39,-13; O:Cochlea, basal turn -33.1,-13.7"},
+  {"name": "Ossicles: the ice cream cone", "z": 4, "preset": "temporal", "note": "In the attic the malleus head sits in front and the incus body behind it, like a ball of ice cream on a cone. Air should surround both.", "mark": "O:Malleus head -40.2,-18.3; O:Incus body -39.8,-16.2; O:Cochlea -31,-17.5"},
+  {"name": "Vestibule and internal auditory canal", "z": 5, "preset": "temporal", "note": "The internal auditory canal carries the facial and vestibulocochlear nerves from the brainstem. Its lateral end meets the vestibule behind and the cochlea in front.", "mark": "O:Vestibule -34.4,-12; O:Internal auditory canal -27,-13.5; O:Cochlea -30.8,-16.7"},
+  {"name": "Lateral semicircular canal", "z": 6.5, "preset": "temporal", "note": "The lateral canal is a ring of fluid around a bony island, just medial to the attic. Its wall is the one cholesteatoma erodes first.", "mark": "O:Lateral semicircular canal -39.8,-11.5; O:Vestibule -34.2,-9.8"},
+  {"name": "Superior semicircular canal", "z": 9, "preset": "temporal", "note": "Higher up, the superior canal is cut across, so it shows as two dots: its front and back limbs. Thin or absent bone over its top is superior canal dehiscence; check it on coronal images.", "mark": "O:Superior canal, front limb -37.5,-14; O:Superior canal, back limb -33.8,-9"},
+  {"name": "Coronal: scutum, ossicles and cochlea", "z": -16, "plane": "coronal", "preset": "temporal", "note": "On the coronal plane the malleus head hangs in the attic above the sharp scutum. The cochlea lies medially, below the level of the attic.", "mark": "O:Malleus head -41,4.4; B:Scutum -42,1.8; O:Cochlea -31,3; O:External auditory canal -44,-1.5"},
+  {"name": "Coronal: facial nerve, mastoid segment", "z": -8, "plane": "coronal", "preset": "temporal", "note": "Further back, the mastoid segment of the facial nerve canal runs straight down towards the stylomastoid foramen. Follow it on the neighbouring slices.", "mark": "O:Facial nerve canal, mastoid segment -39.1,-1"}
+ ]
+}

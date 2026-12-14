@@ -1,0 +1,1602 @@
+[
+{
+"image_id": "s0379",
+"age": "36.00",
+"gender": "f",
+"study_type": "ct angiography neck",
+"pathology": "bleeding",
+"pathology_location": "throat",
+"file": "s0379/ct.nii.gz",
+"size": 2320222
+},
+{
+"image_id": "s0277",
+"age": "43.00",
+"gender": "f",
+"study_type": "ct neck",
+"pathology": "bleeding",
+"pathology_location": "throat",
+"file": "s0277/ct.nii.gz",
+"size": 7813876
+},
+{
+"image_id": "s0032",
+"age": "45.00",
+"gender": "f",
+"study_type": "ct heart-thorakale aorta",
+"pathology": "bleeding",
+"pathology_location": "thorax",
+"file": "s0032/ct.nii.gz",
+"size": 12860194
+},
+{
+"image_id": "s0308",
+"age": "62.00",
+"gender": "m",
+"study_type": "ct angiography abdomen-pelvis-leg",
+"pathology": "bleeding",
+"pathology_location": "abdomen",
+"file": "s0308/ct.nii.gz",
+"size": 21570366
+},
+{
+"image_id": "s0034",
+"age": "60.00",
+"gender": "f",
+"study_type": "ct angiography pelvis-leg",
+"pathology": "bleeding",
+"pathology_location": "abdomen",
+"file": "s0034/ct.nii.gz",
+"size": 28202350
+},
+{
+"image_id": "s1391",
+"age": "65.00",
+"gender": "m",
+"study_type": "ct angiography abdomen-pelvis",
+"pathology": "bleeding",
+"pathology_location": "abdomen",
+"file": "s1391/ct.nii.gz",
+"size": 28901732
+},
+{
+"image_id": "s0361",
+"age": "81.00",
+"gender": "m",
+"study_type": "ct angiography pelvis-leg",
+"pathology": "bleeding",
+"pathology_location": "extremity",
+"file": "s0361/ct.nii.gz",
+"size": 29367575
+},
+{
+"image_id": "s0774",
+"age": "75.00",
+"gender": "f",
+"study_type": "ct angiography pelvis-leg",
+"pathology": "bleeding",
+"pathology_location": "abdomen",
+"file": "s0774/ct.nii.gz",
+"size": 31070072
+},
+{
+"image_id": "s0015",
+"age": "56.00",
+"gender": "m",
+"study_type": "ct abdomen-pelvis",
+"pathology": "bleeding",
+"pathology_location": "abdomen",
+"file": "s0015/ct.nii.gz",
+"size": 34842456
+},
+{
+"image_id": "s1251",
+"age": "75.00",
+"gender": "m",
+"study_type": "ct angiography pelvis-leg",
+"pathology": "bleeding",
+"pathology_location": "extremity",
+"file": "s1251/ct.nii.gz",
+"size": 40224913
+},
+{
+"image_id": "s0933",
+"age": "55.00",
+"gender": "f",
+"study_type": "ct polytrauma",
+"pathology": "bleeding",
+"pathology_location": "extremity",
+"file": "s0933/ct.nii.gz",
+"size": 50244616
+},
+{
+"image_id": "s1249",
+"age": "94.00",
+"gender": "f",
+"study_type": "ct polytrauma",
+"pathology": "bleeding",
+"pathology_location": "pelvis",
+"file": "s1249/ct.nii.gz",
+"size": 63246679
+},
+{
+"image_id": "s1279",
+"age": "64.00",
+"gender": "f",
+"study_type": "ct upper leg left",
+"pathology": "inflammation",
+"pathology_location": "extremity",
+"file": "s1279/ct.nii.gz",
+"size": 2258397
+},
+{
+"image_id": "s1134",
+"age": "63.00",
+"gender": "m",
+"study_type": "ct heart-thorakale aorta",
+"pathology": "inflammation",
+"pathology_location": "thorax",
+"file": "s1134/ct.nii.gz",
+"size": 2461838
+},
+{
+"image_id": "s1185",
+"age": "24.00",
+"gender": "f",
+"study_type": "ct neck",
+"pathology": "inflammation",
+"pathology_location": "throat",
+"file": "s1185/ct.nii.gz",
+"size": 2796622
+},
+{
+"image_id": "s0044",
+"age": "49.00",
+"gender": "f",
+"study_type": "ct neck",
+"pathology": "inflammation",
+"pathology_location": "throat",
+"file": "s0044/ct.nii.gz",
+"size": 3007330
+},
+{
+"image_id": "s0925",
+"age": "79.00",
+"gender": "f",
+"study_type": "ct neck",
+"pathology": "inflammation",
+"pathology_location": "throat",
+"file": "s0925/ct.nii.gz",
+"size": 3602672
+},
+{
+"image_id": "s1026",
+"age": "76.00",
+"gender": "m",
+"study_type": "ct angiography neck-thx-abd-pelvis-leg",
+"pathology": "inflammation",
+"pathology_location": "abdomen",
+"file": "s1026/ct.nii.gz",
+"size": 4366576
+},
+{
+"image_id": "s0736",
+"age": "70.00",
+"gender": "m",
+"study_type": "ct angiography neck-thx-abd-pelvis-leg",
+"pathology": "inflammation",
+"pathology_location": "abdomen",
+"file": "s0736/ct.nii.gz",
+"size": 4950907
+},
+{
+"image_id": "s1043",
+"age": "27.00",
+"gender": "m",
+"study_type": "ct neck",
+"pathology": "inflammation",
+"pathology_location": "throat",
+"file": "s1043/ct.nii.gz",
+"size": 5531277
+},
+{
+"image_id": "s1295",
+"age": "31.00",
+"gender": "f",
+"study_type": "ct neck",
+"pathology": "inflammation",
+"pathology_location": "throat",
+"file": "s1295/ct.nii.gz",
+"size": 5712526
+},
+{
+"image_id": "s0246",
+"age": "50.00",
+"gender": "f",
+"study_type": "ct abdomen-pelvis",
+"pathology": "inflammation",
+"pathology_location": "abdomen",
+"file": "s0246/ct.nii.gz",
+"size": 6322796
+},
+{
+"image_id": "s1156",
+"age": "54.00",
+"gender": "m",
+"study_type": "ct upper leg left",
+"pathology": "inflammation",
+"pathology_location": "extremity",
+"file": "s1156/ct.nii.gz",
+"size": 6460865
+},
+{
+"image_id": "s0167",
+"age": "39.00",
+"gender": "f",
+"study_type": "ct neck",
+"pathology": "inflammation",
+"pathology_location": "throat",
+"file": "s0167/ct.nii.gz",
+"size": 6545138
+},
+{
+"image_id": "s0814",
+"age": "51.00",
+"gender": "f",
+"study_type": "ct neck",
+"pathology": "inflammation",
+"pathology_location": "throat",
+"file": "s0814/ct.nii.gz",
+"size": 6807850
+},
+{
+"image_id": "s1035",
+"age": "21.00",
+"gender": "f",
+"study_type": "ct thorax-neck",
+"pathology": "inflammation",
+"pathology_location": "throat,thorax",
+"file": "s1035/ct.nii.gz",
+"size": 6980527
+},
+{
+"image_id": "s0199",
+"age": "63.00",
+"gender": "m",
+"study_type": "ct thorax-abdomen-pelvis",
+"pathology": "inflammation",
+"pathology_location": "abdomen",
+"file": "s0199/ct.nii.gz",
+"size": 7618747
+},
+{
+"image_id": "s0537",
+"age": "45.00",
+"gender": "m",
+"study_type": "ct neck",
+"pathology": "inflammation",
+"pathology_location": "abdomen",
+"file": "s0537/ct.nii.gz",
+"size": 8426562
+},
+{
+"image_id": "s0039",
+"age": "48.00",
+"gender": "f",
+"study_type": "ct abdomen-pelvis",
+"pathology": "inflammation",
+"pathology_location": "abdomen",
+"file": "s0039/ct.nii.gz",
+"size": 8674928
+},
+{
+"image_id": "s1378",
+"age": "59.00",
+"gender": "f",
+"study_type": "ct hip right",
+"pathology": "inflammation",
+"pathology_location": "extremity",
+"file": "s1378/ct.nii.gz",
+"size": 9541557
+},
+{
+"image_id": "s1010",
+"age": "42.00",
+"gender": "m",
+"study_type": "ct neck",
+"pathology": "inflammation",
+"pathology_location": "throat",
+"file": "s1010/ct.nii.gz",
+"size": 9629769
+},
+{
+"image_id": "s0734",
+"age": "72.00",
+"gender": "m",
+"study_type": "ct neck",
+"pathology": "inflammation",
+"pathology_location": "thorax",
+"file": "s0734/ct.nii.gz",
+"size": 9932236
+},
+{
+"image_id": "s0106",
+"age": "55.00",
+"gender": "m",
+"study_type": "ct abdomen-pelvis",
+"pathology": "inflammation",
+"pathology_location": "thorax",
+"file": "s0106/ct.nii.gz",
+"size": 9972787
+},
+{
+"image_id": "s0793",
+"age": "65.00",
+"gender": "f",
+"study_type": "ct thorax-neck",
+"pathology": "inflammation",
+"pathology_location": "throat",
+"file": "s0793/ct.nii.gz",
+"size": 10411232
+},
+{
+"image_id": "s0515",
+"age": "76.00",
+"gender": "m",
+"study_type": "ct thorax-neck",
+"pathology": "inflammation",
+"pathology_location": "thorax",
+"file": "s0515/ct.nii.gz",
+"size": 10636397
+},
+{
+"image_id": "s0238",
+"age": "17.00",
+"gender": "m",
+"study_type": "ct abdomen-pelvis",
+"pathology": "inflammation",
+"pathology_location": "abdomen",
+"file": "s0238/ct.nii.gz",
+"size": 11331813
+},
+{
+"image_id": "s0000",
+"age": "29.00",
+"gender": "f",
+"study_type": "ct pelvis",
+"pathology": "inflammation",
+"pathology_location": "pelvis",
+"file": "s0000/ct.nii.gz",
+"size": 11530054
+},
+{
+"image_id": "s0114",
+"age": "57.00",
+"gender": "f",
+"study_type": "ct thorax-neck",
+"pathology": "inflammation",
+"pathology_location": "thorax",
+"file": "s0114/ct.nii.gz",
+"size": 12258430
+},
+{
+"image_id": "s1245",
+"age": "70.00",
+"gender": "f",
+"study_type": "ct thorax",
+"pathology": "inflammation",
+"pathology_location": "thorax",
+"file": "s1245/ct.nii.gz",
+"size": 12510467
+},
+{
+"image_id": "s0156",
+"age": "61.00",
+"gender": "f",
+"study_type": "ct abdomen-pelvis",
+"pathology": "inflammation",
+"pathology_location": "abdomen",
+"file": "s0156/ct.nii.gz",
+"size": 12704042
+},
+{
+"image_id": "s0421",
+"age": "63.00",
+"gender": "m",
+"study_type": "ct thorax-abdomen-pelvis",
+"pathology": "inflammation",
+"pathology_location": "abdomen",
+"file": "s0421/ct.nii.gz",
+"size": 12891453
+},
+{
+"image_id": "s1221",
+"age": "78.00",
+"gender": "m",
+"study_type": "ct thorax",
+"pathology": "inflammation",
+"pathology_location": "thorax",
+"file": "s1221/ct.nii.gz",
+"size": 12905362
+},
+{
+"image_id": "s0718",
+"age": "61.00",
+"gender": "f",
+"study_type": "ct thorax-chest",
+"pathology": "inflammation",
+"pathology_location": "thorax",
+"file": "s0718/ct.nii.gz",
+"size": 12909837
+},
+{
+"image_id": "s0769",
+"age": "75.00",
+"gender": "m",
+"study_type": "ct neck",
+"pathology": "inflammation",
+"pathology_location": "throat",
+"file": "s0769/ct.nii.gz",
+"size": 13077221
+},
+{
+"image_id": "s0013",
+"age": "63.00",
+"gender": "m",
+"study_type": "ct abdomen-pelvis",
+"pathology": "inflammation",
+"pathology_location": "abdomen",
+"file": "s0013/ct.nii.gz",
+"size": 15222644
+},
+{
+"image_id": "s0815",
+"age": "88.00",
+"gender": "m",
+"study_type": "ct pelvis",
+"pathology": "inflammation",
+"pathology_location": "pelvis",
+"file": "s0815/ct.nii.gz",
+"size": 15390341
+},
+{
+"image_id": "s0721",
+"age": "33.00",
+"gender": "f",
+"study_type": "ct abdomen",
+"pathology": "inflammation",
+"pathology_location": "abdomen",
+"file": "s0721/ct.nii.gz",
+"size": 15883677
+},
+{
+"image_id": "s1353",
+"age": "56.00",
+"gender": "m",
+"study_type": "ct thorax",
+"pathology": "inflammation",
+"pathology_location": "thorax",
+"file": "s1353/ct.nii.gz",
+"size": 15968050
+},
+{
+"image_id": "s0866",
+"age": "79.00",
+"gender": "m",
+"study_type": "ct thorax",
+"pathology": "inflammation",
+"pathology_location": "thorax",
+"file": "s0866/ct.nii.gz",
+"size": 16182420
+},
+{
+"image_id": "s0220",
+"age": "32.00",
+"gender": "f",
+"study_type": "ct thorax-chest",
+"pathology": "inflammation",
+"pathology_location": "abdomen",
+"file": "s0220/ct.nii.gz",
+"size": 16220030
+},
+{
+"image_id": "s0252",
+"age": "40.00",
+"gender": "f",
+"study_type": "ct abdomen-pelvis",
+"pathology": "inflammation",
+"pathology_location": "abdomen",
+"file": "s0252/ct.nii.gz",
+"size": 18613328
+},
+{
+"image_id": "s0382",
+"age": "81.00",
+"gender": "m",
+"study_type": "ct neck",
+"pathology": "inflammation",
+"pathology_location": "throat",
+"file": "s0382/ct.nii.gz",
+"size": 18892992
+},
+{
+"image_id": "s0212",
+"age": "66.00",
+"gender": "m",
+"study_type": "ct thorax-abdomen",
+"pathology": "inflammation",
+"pathology_location": "abdomen,pelvis",
+"file": "s0212/ct.nii.gz",
+"size": 19028678
+},
+{
+"image_id": "s1100",
+"age": "59.00",
+"gender": "f",
+"study_type": "ct thorax-chest",
+"pathology": "inflammation",
+"pathology_location": "thorax",
+"file": "s1100/ct.nii.gz",
+"size": 19895168
+},
+{
+"image_id": "s1028",
+"age": "65.00",
+"gender": "m",
+"study_type": "ct thorax-chest",
+"pathology": "inflammation",
+"pathology_location": "thorax",
+"file": "s1028/ct.nii.gz",
+"size": 20431571
+},
+{
+"image_id": "s0166",
+"age": "58.00",
+"gender": "m",
+"study_type": "ct abdomen-pelvis",
+"pathology": "inflammation",
+"pathology_location": "thorax",
+"file": "s0166/ct.nii.gz",
+"size": 21197845
+},
+{
+"image_id": "s0328",
+"age": "60.00",
+"gender": "m",
+"study_type": "ct abdomen-pelvis",
+"pathology": "inflammation",
+"pathology_location": "abdomen",
+"file": "s0328/ct.nii.gz",
+"size": 21654056
+},
+{
+"image_id": "s0054",
+"age": "74.00",
+"gender": "f",
+"study_type": "ct abdomen-pelvis",
+"pathology": "inflammation",
+"pathology_location": "abdomen",
+"file": "s0054/ct.nii.gz",
+"size": 21988930
+},
+{
+"image_id": "s0107",
+"age": "87.00",
+"gender": "f",
+"study_type": "ct abdomen-pelvis",
+"pathology": "inflammation",
+"pathology_location": "abdomen",
+"file": "s0107/ct.nii.gz",
+"size": 22099789
+},
+{
+"image_id": "s0963",
+"age": "59.00",
+"gender": "f",
+"study_type": "ct thorax-abdomen-pelvis",
+"pathology": "inflammation",
+"pathology_location": "abdomen,pelvis",
+"file": "s0963/ct.nii.gz",
+"size": 22283822
+},
+{
+"image_id": "s0078",
+"age": "75.00",
+"gender": "m",
+"study_type": "ct abdomen-pelvis",
+"pathology": "inflammation",
+"pathology_location": "abdomen",
+"file": "s0078/ct.nii.gz",
+"size": 22409720
+},
+{
+"image_id": "s1023",
+"age": "64.00",
+"gender": "m",
+"study_type": "ct thorax-neck",
+"pathology": "inflammation",
+"pathology_location": "throat,thorax",
+"file": "s1023/ct.nii.gz",
+"size": 22563192
+},
+{
+"image_id": "s0724",
+"age": "74.00",
+"gender": "m",
+"study_type": "ct angiography pelvis-leg",
+"pathology": "inflammation",
+"pathology_location": "extremity",
+"file": "s0724/ct.nii.gz",
+"size": 23095581
+},
+{
+"image_id": "s0375",
+"age": "46.00",
+"gender": "m",
+"study_type": "ct thorax-abdomen-pelvis",
+"pathology": "inflammation",
+"pathology_location": "abdomen",
+"file": "s0375/ct.nii.gz",
+"size": 24722034
+},
+{
+"image_id": "s1301",
+"age": "77.00",
+"gender": "m",
+"study_type": "ct pelvis",
+"pathology": "inflammation",
+"pathology_location": "extremity",
+"file": "s1301/ct.nii.gz",
+"size": 24731233
+},
+{
+"image_id": "s1264",
+"age": "70.00",
+"gender": "f",
+"study_type": "ct thorax-chest",
+"pathology": "inflammation",
+"pathology_location": "thorax",
+"file": "s1264/ct.nii.gz",
+"size": 26366102
+},
+{
+"image_id": "s0959",
+"age": "47.00",
+"gender": "f",
+"study_type": "ct thorax-abdomen-pelvis",
+"pathology": "inflammation",
+"pathology_location": "thorax,abdomen",
+"file": "s0959/ct.nii.gz",
+"size": 26661979
+},
+{
+"image_id": "s0080",
+"age": "68.00",
+"gender": "m",
+"study_type": "ct thorax-neck",
+"pathology": "inflammation",
+"pathology_location": "thorax",
+"file": "s0080/ct.nii.gz",
+"size": 26932669
+},
+{
+"image_id": "s0810",
+"age": "74.00",
+"gender": "m",
+"study_type": "ct thorax-neck",
+"pathology": "inflammation",
+"pathology_location": "thorax",
+"file": "s0810/ct.nii.gz",
+"size": 28202850
+},
+{
+"image_id": "s1104",
+"age": "57.00",
+"gender": "m",
+"study_type": "ct angiography pelvis-leg",
+"pathology": "inflammation",
+"pathology_location": "extremity",
+"file": "s1104/ct.nii.gz",
+"size": 29435201
+},
+{
+"image_id": "s1210",
+"age": "80.00",
+"gender": "m",
+"study_type": "ct thorax-abdomen-pelvis",
+"pathology": "inflammation",
+"pathology_location": "pelvis",
+"file": "s1210/ct.nii.gz",
+"size": 29815789
+},
+{
+"image_id": "s0983",
+"age": "67.00",
+"gender": "m",
+"study_type": "ct thorax-abdomen-pelvis",
+"pathology": "inflammation",
+"pathology_location": "thorax",
+"file": "s0983/ct.nii.gz",
+"size": 30510333
+},
+{
+"image_id": "s0059",
+"age": "48.00",
+"gender": "f",
+"study_type": "ct thorax-abdomen-pelvis",
+"pathology": "inflammation",
+"pathology_location": "abdomen",
+"file": "s0059/ct.nii.gz",
+"size": 30600925
+},
+{
+"image_id": "s0904",
+"age": "82.00",
+"gender": "m",
+"study_type": "ct thorax-abdomen-pelvis",
+"pathology": "inflammation",
+"pathology_location": "abdomen",
+"file": "s0904/ct.nii.gz",
+"size": 30804955
+},
+{
+"image_id": "s0859",
+"age": "70.00",
+"gender": "f",
+"study_type": "ct thorax-abdomen-pelvis",
+"pathology": "inflammation",
+"pathology_location": "thorax",
+"file": "s0859/ct.nii.gz",
+"size": 30945094
+},
+{
+"image_id": "s0637",
+"age": "72.00",
+"gender": "m",
+"study_type": "ct thorax-abdomen-pelvis",
+"pathology": "inflammation",
+"pathology_location": "thorax",
+"file": "s0637/ct.nii.gz",
+"size": 31000909
+},
+{
+"image_id": "s0830",
+"age": "84.00",
+"gender": "m",
+"study_type": "ct neck-thorax-abdomen-pelvis",
+"pathology": "inflammation",
+"pathology_location": "thorax",
+"file": "s0830/ct.nii.gz",
+"size": 33421757
+},
+{
+"image_id": "s1307",
+"age": "52.00",
+"gender": "m",
+"study_type": "ct thorax-abdomen-pelvis",
+"pathology": "inflammation",
+"pathology_location": "abdomen",
+"file": "s1307/ct.nii.gz",
+"size": 33909800
+},
+{
+"image_id": "s0344",
+"age": "57.00",
+"gender": "m",
+"study_type": "ct thorax-abdomen-pelvis",
+"pathology": "inflammation",
+"pathology_location": "abdomen",
+"file": "s0344/ct.nii.gz",
+"size": 34649552
+},
+{
+"image_id": "s1006",
+"age": "67.00",
+"gender": "f",
+"study_type": "ct thorax-abdomen-pelvis",
+"pathology": "inflammation",
+"pathology_location": "abdomen",
+"file": "s1006/ct.nii.gz",
+"size": 35330063
+},
+{
+"image_id": "s0885",
+"age": "63.00",
+"gender": "m",
+"study_type": "ct thorax-abdomen-pelvis",
+"pathology": "inflammation",
+"pathology_location": "thorax",
+"file": "s0885/ct.nii.gz",
+"size": 36052181
+},
+{
+"image_id": "s0053",
+"age": "30.00",
+"gender": "m",
+"study_type": "ct abdomen-pelvis",
+"pathology": "inflammation",
+"pathology_location": "abdomen",
+"file": "s0053/ct.nii.gz",
+"size": 37820123
+},
+{
+"image_id": "s0172",
+"age": "20.00",
+"gender": "m",
+"study_type": "ct spine",
+"pathology": "trauma",
+"pathology_location": "throat",
+"file": "s0172/ct.nii.gz",
+"size": 1610445
+},
+{
+"image_id": "s0149",
+"age": "47.00",
+"gender": "m",
+"study_type": "ct spine",
+"pathology": "trauma",
+"pathology_location": "throat",
+"file": "s0149/ct.nii.gz",
+"size": 1742914
+},
+{
+"image_id": "s0837",
+"age": "76.00",
+"gender": "f",
+"study_type": "ct upper leg left",
+"pathology": "trauma",
+"pathology_location": "pelvis",
+"file": "s0837/ct.nii.gz",
+"size": 1814119
+},
+{
+"image_id": "s0169",
+"age": "76.00",
+"gender": "m",
+"study_type": "ct spine",
+"pathology": "trauma",
+"pathology_location": "throat",
+"file": "s0169/ct.nii.gz",
+"size": 1849167
+},
+{
+"image_id": "s1179",
+"age": "93.00",
+"gender": "f",
+"study_type": "ct angiography thorax",
+"pathology": "trauma",
+"pathology_location": "thorax",
+"file": "s1179/ct.nii.gz",
+"size": 2755634
+},
+{
+"image_id": "s0209",
+"age": "64.00",
+"gender": "m",
+"study_type": "ct spine",
+"pathology": "trauma",
+"pathology_location": "thorax",
+"file": "s0209/ct.nii.gz",
+"size": 4759633
+},
+{
+"image_id": "s1170",
+"age": "90.00",
+"gender": "f",
+"study_type": "ct upper leg left",
+"pathology": "trauma",
+"pathology_location": "extremity",
+"file": "s1170/ct.nii.gz",
+"size": 4990537
+},
+{
+"image_id": "s0234",
+"age": "72.00",
+"gender": "m",
+"study_type": "ct spine",
+"pathology": "trauma",
+"pathology_location": "head,thorax",
+"file": "s0234/ct.nii.gz",
+"size": 4993539
+},
+{
+"image_id": "s0614",
+"age": "60.00",
+"gender": "m",
+"study_type": "ct pelvis",
+"pathology": "trauma",
+"pathology_location": "pelvis",
+"file": "s0614/ct.nii.gz",
+"size": 5031179
+},
+{
+"image_id": "s1359",
+"age": "48.00",
+"gender": "m",
+"study_type": "ct hip right",
+"pathology": "trauma",
+"pathology_location": "extremity",
+"file": "s1359/ct.nii.gz",
+"size": 5131530
+},
+{
+"image_id": "s0952",
+"age": "93.00",
+"gender": "f",
+"study_type": "ct spine",
+"pathology": "trauma",
+"pathology_location": "thorax",
+"file": "s0952/ct.nii.gz",
+"size": 5640252
+},
+{
+"image_id": "s0712",
+"age": "81.00",
+"gender": "f",
+"study_type": "ct pelvis",
+"pathology": "trauma",
+"pathology_location": "pelvis",
+"file": "s0712/ct.nii.gz",
+"size": 6049295
+},
+{
+"image_id": "s1195",
+"age": "51.00",
+"gender": "m",
+"study_type": "ct neck",
+"pathology": "trauma",
+"pathology_location": "throat,thorax",
+"file": "s1195/ct.nii.gz",
+"size": 6509480
+},
+{
+"image_id": "s0850",
+"age": "63.00",
+"gender": "f",
+"study_type": "ct upper leg left",
+"pathology": "trauma",
+"pathology_location": "extremity",
+"file": "s0850/ct.nii.gz",
+"size": 6579735
+},
+{
+"image_id": "s0776",
+"age": "85.00",
+"gender": "f",
+"study_type": "ct pelvis",
+"pathology": "trauma",
+"pathology_location": "abdomen",
+"file": "s0776/ct.nii.gz",
+"size": 7526763
+},
+{
+"image_id": "s1234",
+"age": "57.00",
+"gender": "f",
+"study_type": "ct angiography pelvis-leg",
+"pathology": "trauma",
+"pathology_location": "extremity",
+"file": "s1234/ct.nii.gz",
+"size": 8126276
+},
+{
+"image_id": "s1141",
+"age": "87.00",
+"gender": "f",
+"study_type": "ct pelvis",
+"pathology": "trauma",
+"pathology_location": "pelvis",
+"file": "s1141/ct.nii.gz",
+"size": 8381620
+},
+{
+"image_id": "s1017",
+"age": "84.00",
+"gender": "f",
+"study_type": "ct spine",
+"pathology": "trauma",
+"pathology_location": "thorax,abdomen",
+"file": "s1017/ct.nii.gz",
+"size": 8512411
+},
+{
+"image_id": "s0818",
+"age": "34.00",
+"gender": "m",
+"study_type": "ct pelvis",
+"pathology": "trauma",
+"pathology_location": "pelvis",
+"file": "s0818/ct.nii.gz",
+"size": 8608935
+},
+{
+"image_id": "s0564",
+"age": "64.00",
+"gender": "f",
+"study_type": "ct pelvis",
+"pathology": "trauma",
+"pathology_location": "pelvis",
+"file": "s0564/ct.nii.gz",
+"size": 8696796
+},
+{
+"image_id": "s1215",
+"age": "57.00",
+"gender": "m",
+"study_type": "ct polytrauma",
+"pathology": "trauma",
+"pathology_location": "extremity",
+"file": "s1215/ct.nii.gz",
+"size": 8782983
+},
+{
+"image_id": "s0772",
+"age": "66.00",
+"gender": "m",
+"study_type": "ct pelvis",
+"pathology": "trauma",
+"pathology_location": "extremity",
+"file": "s0772/ct.nii.gz",
+"size": 8936046
+},
+{
+"image_id": "s0506",
+"age": "58.00",
+"gender": "m",
+"study_type": "ct pelvis",
+"pathology": "trauma",
+"pathology_location": "pelvis",
+"file": "s0506/ct.nii.gz",
+"size": 9358887
+},
+{
+"image_id": "s1050",
+"age": "83.00",
+"gender": "f",
+"study_type": "ct pelvis",
+"pathology": "trauma",
+"pathology_location": "extremity",
+"file": "s1050/ct.nii.gz",
+"size": 9544205
+},
+{
+"image_id": "s0819",
+"age": "81.00",
+"gender": "f",
+"study_type": "ct pelvis",
+"pathology": "trauma",
+"pathology_location": "pelvis",
+"file": "s0819/ct.nii.gz",
+"size": 10185720
+},
+{
+"image_id": "s0947",
+"age": "28.00",
+"gender": "m",
+"study_type": "ct pelvis",
+"pathology": "trauma",
+"pathology_location": "pelvis",
+"file": "s0947/ct.nii.gz",
+"size": 10274316
+},
+{
+"image_id": "s0633",
+"age": "80.00",
+"gender": "f",
+"study_type": "ct upper leg left",
+"pathology": "trauma",
+"pathology_location": "extremity",
+"file": "s0633/ct.nii.gz",
+"size": 11275718
+},
+{
+"image_id": "s0399",
+"age": "49.00",
+"gender": "f",
+"study_type": "ct pelvis",
+"pathology": "trauma",
+"pathology_location": "pelvis",
+"file": "s0399/ct.nii.gz",
+"size": 11307977
+},
+{
+"image_id": "s0981",
+"age": "94.00",
+"gender": "m",
+"study_type": "ct pelvis",
+"pathology": "trauma",
+"pathology_location": "extremity",
+"file": "s0981/ct.nii.gz",
+"size": 11986918
+},
+{
+"image_id": "s0646",
+"age": "81.00",
+"gender": "m",
+"study_type": "ct pelvis",
+"pathology": "trauma",
+"pathology_location": "extremity",
+"file": "s0646/ct.nii.gz",
+"size": 12418303
+},
+{
+"image_id": "s0475",
+"age": "49.00",
+"gender": "f",
+"study_type": "ct pelvis",
+"pathology": "trauma",
+"pathology_location": "extremity",
+"file": "s0475/ct.nii.gz",
+"size": 12776017
+},
+{
+"image_id": "s1041",
+"age": "92.00",
+"gender": "f",
+"study_type": "ct pelvis",
+"pathology": "trauma",
+"pathology_location": "extremity",
+"file": "s1041/ct.nii.gz",
+"size": 12795083
+},
+{
+"image_id": "s1125",
+"age": "91.00",
+"gender": "m",
+"study_type": "ct angiography pelvis-leg",
+"pathology": "trauma",
+"pathology_location": "pelvis",
+"file": "s1125/ct.nii.gz",
+"size": 14699286
+},
+{
+"image_id": "s0573",
+"age": "88.00",
+"gender": "f",
+"study_type": "ct pelvis",
+"pathology": "trauma",
+"pathology_location": "pelvis",
+"file": "s0573/ct.nii.gz",
+"size": 15258308
+},
+{
+"image_id": "s0462",
+"age": "80.00",
+"gender": "f",
+"study_type": "ct spine",
+"pathology": "trauma",
+"pathology_location": "thorax",
+"file": "s0462/ct.nii.gz",
+"size": 15478801
+},
+{
+"image_id": "s0821",
+"age": "42.00",
+"gender": "m",
+"study_type": "ct neck-thorax-abdomen-pelvis",
+"pathology": "trauma",
+"pathology_location": "thorax,throat",
+"file": "s0821/ct.nii.gz",
+"size": 15746084
+},
+{
+"image_id": "s0035",
+"age": "58.00",
+"gender": "m",
+"study_type": "ct upper limb both",
+"pathology": "trauma",
+"pathology_location": "thorax",
+"file": "s0035/ct.nii.gz",
+"size": 15949755
+},
+{
+"image_id": "s0943",
+"age": "69.00",
+"gender": "m",
+"study_type": "ct upper leg left",
+"pathology": "trauma",
+"pathology_location": "extremity",
+"file": "s0943/ct.nii.gz",
+"size": 16333433
+},
+{
+"image_id": "s0951",
+"age": "72.00",
+"gender": "f",
+"study_type": "ct pelvis",
+"pathology": "trauma",
+"pathology_location": "extremity",
+"file": "s0951/ct.nii.gz",
+"size": 16366564
+},
+{
+"image_id": "s0862",
+"age": "73.00",
+"gender": "m",
+"study_type": "ct pelvis",
+"pathology": "trauma",
+"pathology_location": "pelvis",
+"file": "s0862/ct.nii.gz",
+"size": 16963895
+},
+{
+"image_id": "s0714",
+"age": "61.00",
+"gender": "m",
+"study_type": "ct thorax-chest",
+"pathology": "trauma",
+"pathology_location": "thorax",
+"file": "s0714/ct.nii.gz",
+"size": 17495515
+},
+{
+"image_id": "s1399",
+"age": "56.00",
+"gender": "f",
+"study_type": "ct hip right",
+"pathology": "trauma",
+"pathology_location": "extremity",
+"file": "s1399/ct.nii.gz",
+"size": 18014254
+},
+{
+"image_id": "s0482",
+"age": "54.00",
+"gender": "f",
+"study_type": "ct spine",
+"pathology": "trauma",
+"pathology_location": "extremity",
+"file": "s0482/ct.nii.gz",
+"size": 18438664
+},
+{
+"image_id": "s0104",
+"age": "84.00",
+"gender": "f",
+"study_type": "ct pelvis",
+"pathology": "trauma",
+"pathology_location": "pelvis",
+"file": "s0104/ct.nii.gz",
+"size": 21774569
+},
+{
+"image_id": "s0454",
+"age": "83.00",
+"gender": "f",
+"study_type": "ct pelvis",
+"pathology": "trauma",
+"pathology_location": "extremity",
+"file": "s0454/ct.nii.gz",
+"size": 23729499
+},
+{
+"image_id": "s1357",
+"age": "82.00",
+"gender": "f",
+"study_type": "ct hip right",
+"pathology": "trauma",
+"pathology_location": "extremity",
+"file": "s1357/ct.nii.gz",
+"size": 24330222
+},
+{
+"image_id": "s1289",
+"age": "75.00",
+"gender": "m",
+"study_type": "ct spine",
+"pathology": "trauma",
+"pathology_location": "thorax,abdomen",
+"file": "s1289/ct.nii.gz",
+"size": 24699831
+},
+{
+"image_id": "s0907",
+"age": "73.00",
+"gender": "m",
+"study_type": "ct pelvis",
+"pathology": "trauma",
+"pathology_location": "extremity",
+"file": "s0907/ct.nii.gz",
+"size": 24999803
+},
+{
+"image_id": "s0439",
+"age": "52.00",
+"gender": "m",
+"study_type": "ct heart-thorakale aorta",
+"pathology": "trauma",
+"pathology_location": "thorax",
+"file": "s0439/ct.nii.gz",
+"size": 25661401
+},
+{
+"image_id": "s1354",
+"age": "31.00",
+"gender": "m",
+"study_type": "ct polytrauma",
+"pathology": "trauma",
+"pathology_location": "thorax",
+"file": "s1354/ct.nii.gz",
+"size": 28037758
+},
+{
+"image_id": "s1319",
+"age": "81.00",
+"gender": "f",
+"study_type": "ct spine",
+"pathology": "trauma",
+"pathology_location": "thorax",
+"file": "s1319/ct.nii.gz",
+"size": 29775625
+},
+{
+"image_id": "s0934",
+"age": "82.00",
+"gender": "m",
+"study_type": "ct thorax-chest",
+"pathology": "trauma",
+"pathology_location": "thorax",
+"file": "s0934/ct.nii.gz",
+"size": 29885155
+},
+{
+"image_id": "s0986",
+"age": "88.00",
+"gender": "f",
+"study_type": "ct polytrauma",
+"pathology": "trauma",
+"pathology_location": "thorax,abdomen,pelvis",
+"file": "s0986/ct.nii.gz",
+"size": 31401874
+},
+{
+"image_id": "s0994",
+"age": "79.00",
+"gender": "m",
+"study_type": "ct neck-thorax-abdomen-pelvis",
+"pathology": "trauma",
+"pathology_location": "abdomen",
+"file": "s0994/ct.nii.gz",
+"size": 31500103
+},
+{
+"image_id": "s0860",
+"age": "56.00",
+"gender": "m",
+"study_type": "ct polytrauma",
+"pathology": "trauma",
+"pathology_location": "thorax",
+"file": "s0860/ct.nii.gz",
+"size": 33342029
+},
+{
+"image_id": "s0345",
+"age": "53.00",
+"gender": "m",
+"study_type": "ct spine",
+"pathology": "trauma",
+"pathology_location": "abdomen",
+"file": "s0345/ct.nii.gz",
+"size": 34349024
+},
+{
+"image_id": "s0423",
+"age": "65.00",
+"gender": "m",
+"study_type": "ct neck-thorax-abdomen-pelvis",
+"pathology": "trauma",
+"pathology_location": "thorax",
+"file": "s0423/ct.nii.gz",
+"size": 40545187
+},
+{
+"image_id": "s0937",
+"age": "79.00",
+"gender": "m",
+"study_type": "ct angiography pelvis-leg",
+"pathology": "trauma",
+"pathology_location": "extremity",
+"file": "s0937/ct.nii.gz",
+"size": 40714901
+},
+{
+"image_id": "s0358",
+"age": "90.00",
+"gender": "f",
+"study_type": "ct pelvis",
+"pathology": "trauma",
+"pathology_location": "abdomen",
+"file": "s0358/ct.nii.gz",
+"size": 41127576
+},
+{
+"image_id": "s0727",
+"age": "88.00",
+"gender": "f",
+"study_type": "ct polytrauma",
+"pathology": "trauma",
+"pathology_location": "extremity",
+"file": "s0727/ct.nii.gz",
+"size": 42027754
+},
+{
+"image_id": "s0373",
+"age": "80.00",
+"gender": "f",
+"study_type": "ct thorax-neck",
+"pathology": "vascular",
+"pathology_location": "thorax",
+"file": "s0373/ct.nii.gz",
+"size": 7495119
+},
+{
+"image_id": "s0729",
+"age": "71.00",
+"gender": "f",
+"study_type": "ct angiography thorax",
+"pathology": "vascular",
+"pathology_location": "thorax",
+"file": "s0729/ct.nii.gz",
+"size": 8465952
+},
+{
+"image_id": "s1225",
+"age": "69.00",
+"gender": "f",
+"study_type": "ct angiography thorax",
+"pathology": "vascular",
+"pathology_location": "thorax,abdomen,pelvis",
+"file": "s1225/ct.nii.gz",
+"size": 9356119
+},
+{
+"image_id": "s0405",
+"age": "66.00",
+"gender": "f",
+"study_type": "ct angiography thorax",
+"pathology": "vascular",
+"pathology_location": "thorax",
+"file": "s0405/ct.nii.gz",
+"size": 10172216
+},
+{
+"image_id": "s0398",
+"age": "55.00",
+"gender": "m",
+"study_type": "ct angiography thorax",
+"pathology": "vascular",
+"pathology_location": "thorax",
+"file": "s0398/ct.nii.gz",
+"size": 12494135
+},
+{
+"image_id": "s0508",
+"age": "63.00",
+"gender": "m",
+"study_type": "ct angiography thorax",
+"pathology": "vascular",
+"pathology_location": "thorax",
+"file": "s0508/ct.nii.gz",
+"size": 12755860
+},
+{
+"image_id": "s0784",
+"age": "73.00",
+"gender": "f",
+"study_type": "ct angiography thorax",
+"pathology": "vascular",
+"pathology_location": "thorax",
+"file": "s0784/ct.nii.gz",
+"size": 12809935
+},
+{
+"image_id": "s1201",
+"age": "75.00",
+"gender": "m",
+"study_type": "ct angiography thorax",
+"pathology": "vascular",
+"pathology_location": "thorax",
+"file": "s1201/ct.nii.gz",
+"size": 12888310
+},
+{
+"image_id": "s1172",
+"age": "21.00",
+"gender": "m",
+"study_type": "ct angiography thorax",
+"pathology": "vascular",
+"pathology_location": "thorax",
+"file": "s1172/ct.nii.gz",
+"size": 13020456
+},
+{
+"image_id": "s0654",
+"age": "77.00",
+"gender": "m",
+"study_type": "ct angiography thorax",
+"pathology": "vascular",
+"pathology_location": "thorax",
+"file": "s0654/ct.nii.gz",
+"size": 15038605
+},
+{
+"image_id": "s0271",
+"age": "59.00",
+"gender": "m",
+"study_type": "ct angiography thorax",
+"pathology": "vascular",
+"pathology_location": "thorax",
+"file": "s0271/ct.nii.gz",
+"size": 15269634
+},
+{
+"image_id": "s1375",
+"age": "75.00",
+"gender": "m",
+"study_type": "ct angiography thorax-abdomen-pelvis",
+"pathology": "vascular",
+"pathology_location": "thorax",
+"file": "s1375/ct.nii.gz",
+"size": 16061243
+},
+{
+"image_id": "s0498",
+"age": "65.00",
+"gender": "m",
+"study_type": "ct thorax-abdomen-pelvis",
+"pathology": "vascular",
+"pathology_location": "abdomen,pelvis",
+"file": "s0498/ct.nii.gz",
+"size": 17247156
+},
+{
+"image_id": "s1042",
+"age": "40.00",
+"gender": "m",
+"study_type": "ct thorax",
+"pathology": "vascular",
+"pathology_location": "thorax",
+"file": "s1042/ct.nii.gz",
+"size": 20179112
+},
+{
+"image_id": "s1374",
+"age": "75.00",
+"gender": "m",
+"study_type": "ct angiography abdomen-pelvis",
+"pathology": "vascular",
+"pathology_location": "abdomen",
+"file": "s1374/ct.nii.gz",
+"size": 22235866
+},
+{
+"image_id": "s1405",
+"age": "76.00",
+"gender": "m",
+"study_type": "ct angiography abdomen-pelvis",
+"pathology": "vascular",
+"pathology_location": "abdomen",
+"file": "s1405/ct.nii.gz",
+"size": 23608060
+},
+{
+"image_id": "s1403",
+"age": "60.00",
+"gender": "m",
+"study_type": "ct angiography abdomen-pelvis",
+"pathology": "vascular",
+"pathology_location": "abdomen",
+"file": "s1403/ct.nii.gz",
+"size": 24869299
+},
+{
+"image_id": "s1386",
+"age": "87.00",
+"gender": "m",
+"study_type": "ct angiography thorax-abdomen-pelvis",
+"pathology": "vascular",
+"pathology_location": "abdomen",
+"file": "s1386/ct.nii.gz",
+"size": 25142874
+}
+]

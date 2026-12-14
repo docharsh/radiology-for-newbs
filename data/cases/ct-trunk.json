@@ -1,0 +1,121 @@
+{
+ "modality": "ct",
+ "normality": "A 40-year-old scanned after major trauma. The dataset lists this scan as having no pathology. The dataset resampled it to 1.5 mm, so it is softer than a hospital original.",
+ "credits": [
+  {
+   "what": "Images and outlines",
+   "text": "TotalSegmentator dataset v2.0.1, subject s0790 (Wasserthal and colleagues, University Hospital Basel). Trimmed and repacked for the web.",
+   "licence": "CC BY 4.0",
+   "url": "https://doi.org/10.5281/zenodo.10047292"
+  }
+ ],
+ "scan": {
+  "Scanner": "Siemens Somatom Force",
+  "Tube voltage": "100 kVp"
+ },
+ "contrast": "Iodinated contrast into a vein. Arteries and veins are both bright.",
+ "region": "abdomen",
+ "title": "Normal abdomen and pelvis with contrast",
+ "summary": "From the diaphragm to the hip joints, with every major organ, vessel, muscle and bone named wherever you scroll.",
+ "presets": [
+  "soft",
+  "liver",
+  "bone"
+ ],
+ "levels": [
+  {
+   "name": "Liver and spleen",
+   "z": 378,
+   "note": "Start every abdominal read by scrolling one organ at a time from top to bottom.",
+   "focus": [
+    "Liver",
+    "Spleen",
+    "Stomach",
+    "Aorta",
+    "Inferior vena cava"
+   ]
+  },
+  {
+   "name": "Adrenals",
+   "z": 355,
+   "note": "Each adrenal is a thin Y or V shape. Look for a rounded limb.",
+   "focus": [
+    "Right adrenal gland",
+    "Left adrenal gland",
+    "Portal and splenic veins",
+    "Pancreas"
+   ]
+  },
+  {
+   "name": "Kidneys and duodenum",
+   "z": 310,
+   "note": "The duodenum wraps around the head of the pancreas.",
+   "focus": [
+    "Right kidney",
+    "Left kidney",
+    "Duodenum",
+    "Pancreas"
+   ]
+  },
+  {
+   "name": "Aortic bifurcation",
+   "z": 246,
+   "note": "The aorta divides at about L4. The inferior vena cava forms slightly lower, on the right.",
+   "focus": [
+    "Aorta",
+    "Inferior vena cava",
+    "Colon",
+    "Small bowel"
+   ]
+  },
+  {
+   "name": "Iliac vessels and sacrum",
+   "z": 175,
+   "note": "Nodes lie along the iliac vessels. Follow each vessel down through the pelvis so a node is not mistaken for it.",
+   "focus": [
+    "Right iliopsoas",
+    "Left iliopsoas",
+    "Right iliac artery",
+    "Left iliac artery",
+    "Sacrum"
+   ]
+  },
+  {
+   "name": "Uterus and full bladder",
+   "z": 124,
+   "note": "A full bladder lifts the bowel away and makes the uterus and the pelvic side walls easier to see. The external iliac vessels run along each side wall.",
+   "focus": [
+    "Urinary bladder"
+   ],
+   "mark": "O:Uterus 5,-140; O:Rectosigmoid colon -15,-105; V:Right external iliac vessels -66,-183; V:Left external iliac vessels 51,-185"
+  },
+  {
+   "name": "Hip joints",
+   "z": 72,
+   "note": "The femoral vein lies on the inner side of the artery. Check the bones on the bone window before you finish: both femoral heads should sit centrally in their sockets.",
+   "focus": [
+    "Right femur",
+    "Left femur",
+    "Right hip bone",
+    "Left hip bone"
+   ],
+   "mark": "V:Right femoral artery -84,-203; V:Right femoral vein -75,-201; V:Left femoral artery 66,-208; V:Left femoral vein 57,-206; O:Rectum -8,-133; M:Right obturator internus -52,-160; M:Left obturator internus 37,-155"
+  }
+ ],
+ "source": {
+  "series": [
+   {
+    "id": "ce",
+    "name": "With contrast",
+    "path": "totalseg/s0790/ct.nii.gz",
+    "preset": "soft"
+   }
+  ],
+  "totalseg": "s0790",
+  "labels_by": "TotalSegmentator dataset outlines, made by software and corrected by the dataset's authors.",
+  "z": [
+   62,
+   430
+  ]
+ }
+}

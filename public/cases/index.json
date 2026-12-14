@@ -1,0 +1,1035 @@
+[
+ {
+  "id": "ct-brain",
+  "modality": "ct",
+  "region": "brain",
+  "title": "Normal brain, no contrast",
+  "summary": "From the skull base to the vertex, with the cisterns, ventricles and deep grey matter named."
+ },
+ {
+  "id": "mri-brain",
+  "modality": "mri",
+  "region": "brain",
+  "title": "Normal brain MRI",
+  "summary": "T1, T2, FLAIR and T2* of the same head, at 1 mm for the first three."
+ },
+ {
+  "id": "xray-brain",
+  "modality": "xray",
+  "region": "brain",
+  "title": "Normal lateral skull",
+  "summary": "A normal skull from the side: vault, sinuses, sella, jaw and upper neck.",
+  "kind": "normal"
+ },
+ {
+  "id": "ct-brain-1-edh",
+  "modality": "ct",
+  "region": "brain",
+  "title": "Extradural haematoma",
+  "summary": "A small right frontal extradural haematoma under a skull fracture.",
+  "kind": "pathology",
+  "finding": "Extradural haematoma"
+ },
+ {
+  "id": "ct-brain-2-sdh",
+  "modality": "ct",
+  "region": "brain",
+  "title": "Acute subdural haematoma",
+  "summary": "A crescent of blood over the right hemisphere, pushing the midline to the left.",
+  "kind": "pathology",
+  "finding": "Subdural haematoma"
+ },
+ {
+  "id": "ct-brain-3-sdh-mixed",
+  "modality": "ct",
+  "region": "brain",
+  "title": "Subdural haematoma of mixed age",
+  "summary": "A thin left subdural collection over the whole hemisphere, with old and new blood.",
+  "kind": "pathology",
+  "finding": "Subdural haematoma, mixed age"
+ },
+ {
+  "id": "ct-brain-4-sah",
+  "modality": "ct",
+  "region": "brain",
+  "title": "Subarachnoid haemorrhage",
+  "summary": "Blood in the sulci over the right convexity and near the vertex, the easiest bleed to miss.",
+  "kind": "pathology",
+  "finding": "Subarachnoid haemorrhage"
+ },
+ {
+  "id": "ct-brain-5-ich",
+  "modality": "ct",
+  "region": "brain",
+  "title": "Intracerebral haemorrhage",
+  "summary": "A left basal ganglia haematoma with surrounding oedema and mass effect.",
+  "kind": "pathology",
+  "finding": "Intracerebral haemorrhage"
+ },
+ {
+  "id": "ct-brain-6-ivh",
+  "modality": "ct",
+  "region": "brain",
+  "title": "Intraventricular haemorrhage",
+  "summary": "A bleed in the left caudate head that has burst into the left lateral ventricle.",
+  "kind": "pathology",
+  "finding": "Intraventricular haemorrhage"
+ },
+ {
+  "id": "mri-brain-1-glioblastoma",
+  "modality": "mri",
+  "region": "brain",
+  "title": "Glioblastoma",
+  "summary": "A rim-enhancing mass with a necrotic centre in the left temporal lobe, wrapped in a wide zone of oedema.",
+  "kind": "pathology",
+  "finding": "Glioma"
+ },
+ {
+  "id": "mri-brain-2-infarct",
+  "modality": "mri",
+  "region": "brain",
+  "title": "Acute left MCA infarct",
+  "summary": "Bright diffusion and dark ADC across the left middle cerebral artery territory, with little change on FLAIR yet.",
+  "kind": "pathology",
+  "finding": "Acute infarct"
+ },
+ {
+  "id": "mri-brain-3-ms",
+  "modality": "mri",
+  "region": "brain",
+  "title": "Multiple sclerosis",
+  "summary": "Many ovoid FLAIR plaques beside the ventricles and in the deep white matter.",
+  "kind": "pathology",
+  "finding": "Multiple sclerosis"
+ },
+ {
+  "id": "mri-brain-4-schwannoma",
+  "modality": "mri",
+  "region": "brain",
+  "title": "Vestibular schwannoma",
+  "summary": "An enhancing mass in the left cerebellopontine angle that reaches into the internal auditory canal.",
+  "kind": "pathology",
+  "finding": "Vestibular schwannoma"
+ },
+ {
+  "id": "xray-brain-1-skull-fracture",
+  "modality": "xray",
+  "region": "brain",
+  "title": "Linear skull fracture",
+  "summary": "A sharp dark line running down from the vertex on a frontal skull view.",
+  "kind": "pathology",
+  "finding": "Skull fracture"
+ },
+ {
+  "id": "xray-brain-2-myeloma",
+  "modality": "xray",
+  "region": "brain",
+  "title": "Multiple myeloma of the skull",
+  "summary": "Many small, round, punched-out holes in the skull vault.",
+  "kind": "pathology",
+  "finding": "Lytic skull lesions"
+ },
+ {
+  "id": "ct-headneck",
+  "modality": "ct",
+  "region": "headneck",
+  "title": "Normal head and neck CT angiogram",
+  "summary": "Contrast study from the top of the skull to the thoracic inlet, at 0.6 mm between slices."
+ },
+ {
+  "id": "ct-headneck-pns",
+  "modality": "ct",
+  "region": "headneck",
+  "title": "Normal CT paranasal sinuses",
+  "summary": "Thin bone-kernel CT of clear sinuses: the four sinus groups, the turbinates and the ostiomeatal complex that drains them.",
+  "kind": "normal"
+ },
+ {
+  "id": "ct-headneck-temporal",
+  "modality": "ct",
+  "region": "headneck",
+  "title": "Normal CT temporal bone",
+  "summary": "Sub-millimetre bone-kernel CT of both ears: the ossicles, cochlea, vestibule, semicircular canals and facial nerve canal.",
+  "kind": "normal"
+ },
+ {
+  "id": "mri-neck",
+  "modality": "mri",
+  "region": "headneck",
+  "title": "Normal neck MRI",
+  "summary": "Axial T1 from the vocal folds to the top of the chest."
+ },
+ {
+  "id": "usg-headneck",
+  "modality": "usg",
+  "region": "headneck",
+  "title": "Normal thyroid and neck vessels",
+  "summary": "A healthy left thyroid lobe with the carotid artery and jugular vein beside it, in a sweep you can scroll.",
+  "kind": "normal"
+ },
+ {
+  "id": "xray-headneck",
+  "modality": "xray",
+  "region": "headneck",
+  "title": "Normal lateral neck",
+  "summary": "The airway and the soft tissue in front of the cervical spine.",
+  "kind": "normal"
+ },
+ {
+  "id": "ct-headneck-1-abscess",
+  "modality": "ct",
+  "region": "headneck",
+  "title": "Deep neck abscess",
+  "summary": "A rim-enhancing collection in the right carotid space, where the internal jugular vein no longer fills.",
+  "kind": "pathology",
+  "finding": "Neck abscess"
+ },
+ {
+  "id": "ct-headneck-pns-1-crs",
+  "modality": "ct",
+  "region": "headneck",
+  "title": "Mucosal thickening of both maxillary sinuses",
+  "summary": "Thick mucosa lines both maxillary sinuses, worse on the right, the commonest finding on sinus CT and the pattern of chronic rhinosinusitis.",
+  "kind": "pathology",
+  "finding": "Sinusitis"
+ },
+ {
+  "id": "mri-headneck-1-oropharynx",
+  "modality": "mri",
+  "region": "headneck",
+  "title": "Oropharyngeal cancer with nodes",
+  "summary": "A primary tumour in the left oropharynx with large necrotic and cystic neck nodes on both sides.",
+  "kind": "pathology",
+  "finding": "Oropharyngeal cancer"
+ },
+ {
+  "id": "usg-headneck-1-benign-nodule",
+  "modality": "usg",
+  "region": "headneck",
+  "title": "Benign thyroid nodule",
+  "summary": "Oval, solid nodules of the same brightness as the thyroid, with a thin dark rim, proven benign.",
+  "kind": "pathology",
+  "finding": "Thyroid nodule"
+ },
+ {
+  "id": "usg-headneck-2-malignant-nodule",
+  "modality": "usg",
+  "region": "headneck",
+  "title": "Malignant thyroid nodule",
+  "summary": "Small, dark, taller-than-wide nodules, proven malignant at biopsy.",
+  "kind": "pathology",
+  "finding": "Thyroid cancer"
+ },
+ {
+  "id": "usg-headneck-3-lymphadenopathy",
+  "modality": "usg",
+  "region": "headneck",
+  "title": "Abnormal neck lymph nodes",
+  "summary": "Rounded nodes with no fatty hilum and disordered internal vessels.",
+  "kind": "pathology",
+  "finding": "Cervical lymphadenopathy"
+ },
+ {
+  "id": "usg-headneck-4-carotid-stenosis",
+  "modality": "usg",
+  "region": "headneck",
+  "title": "Internal carotid artery stenosis",
+  "summary": "A raised peak velocity in the proximal internal carotid artery.",
+  "kind": "pathology",
+  "finding": "Carotid stenosis"
+ },
+ {
+  "id": "usg-headneck-5-tirads",
+  "modality": "usg",
+  "region": "headneck",
+  "title": "Scoring thyroid nodules with ACR TI-RADS",
+  "summary": "Five biopsy-proven nodules, from almost cystic to taller-than-wide with bright foci, scored feature by feature.",
+  "kind": "pathology",
+  "finding": "Thyroid nodule (TI-RADS)"
+ },
+ {
+  "id": "xray-headneck-1-retropharyngeal",
+  "modality": "xray",
+  "region": "headneck",
+  "title": "Retropharyngeal abscess",
+  "summary": "A thick band of soft tissue in front of the upper cervical spine pushing the airway forward.",
+  "kind": "pathology",
+  "finding": "Retropharyngeal swelling"
+ },
+ {
+  "id": "xray-headneck-2-mandible-fracture",
+  "modality": "xray",
+  "region": "headneck",
+  "title": "Fracture of the mandible",
+  "summary": "A dark line through the body of the jaw on a panoramic radiograph.",
+  "kind": "pathology",
+  "finding": "Mandibular fracture"
+ },
+ {
+  "id": "ct-spine",
+  "modality": "ct",
+  "region": "spine",
+  "title": "Normal whole spine",
+  "summary": "Every vertebra from C1 to the sacrum is named. Open it in the sagittal plane to check alignment."
+ },
+ {
+  "id": "mri-spine",
+  "modality": "mri",
+  "region": "spine",
+  "title": "Normal whole spine MRI",
+  "summary": "T2 and T1 from the skull base to L4, at 1 mm."
+ },
+ {
+  "id": "xray-spine",
+  "modality": "xray",
+  "region": "spine",
+  "title": "Normal lumbar spine",
+  "summary": "Frontal and lateral lumbar spine: five vertebrae, discs, pedicles and the sacroiliac joints.",
+  "kind": "normal"
+ },
+ {
+  "id": "ct-spine-1-fracture",
+  "modality": "ct",
+  "region": "spine",
+  "title": "Compression fracture with a vacuum cleft",
+  "summary": "A collapsed T12 vertebral body with gas inside it, the sign of a fracture that has not healed.",
+  "kind": "pathology",
+  "finding": "Osteoporotic compression fracture"
+ },
+ {
+  "id": "mri-spine-1-disc",
+  "modality": "mri",
+  "region": "spine",
+  "title": "Lumbar disc extrusion",
+  "summary": "A degenerate L3-L4 disc with an extruded fragment that fills the canal, plus wear at the lower discs.",
+  "kind": "pathology",
+  "finding": "Disc herniation"
+ },
+ {
+  "id": "xray-spine-1-ankylosing-spondylitis",
+  "modality": "xray",
+  "region": "spine",
+  "title": "Ankylosing spondylitis",
+  "summary": "Thin bony bridges joining the vertebrae: the bamboo spine.",
+  "kind": "pathology",
+  "finding": "Ankylosing spondylitis"
+ },
+ {
+  "id": "xray-spine-2-compression-fracture",
+  "modality": "xray",
+  "region": "spine",
+  "title": "Lumbar compression fracture",
+  "summary": "A vertebral body that has lost height, compared with the normal one above it.",
+  "kind": "pathology",
+  "finding": "Compression fracture"
+ },
+ {
+  "id": "xray-spine-3-scoliosis",
+  "modality": "xray",
+  "region": "spine",
+  "title": "Lumbar scoliosis",
+  "summary": "A sideways curve of the lumbar spine with a tilted pelvis.",
+  "kind": "pathology",
+  "finding": "Scoliosis"
+ },
+ {
+  "id": "ct-thorax",
+  "modality": "ct",
+  "region": "thorax",
+  "title": "Normal chest, no contrast",
+  "summary": "Thin 1 mm slices from lung apex to kidneys, in a soft-tissue and a sharp lung reconstruction you can compare side by side."
+ },
+ {
+  "id": "ct-thorax-hrct",
+  "modality": "ct",
+  "region": "thorax",
+  "title": "Normal HRCT of the lungs",
+  "summary": "Thin 1 mm sharp-kernel slices in a lung window: how to read HRCT, and the secondary pulmonary lobule every pattern is built on.",
+  "kind": "normal"
+ },
+ {
+  "id": "mri-heart",
+  "modality": "mri",
+  "region": "thorax",
+  "title": "Normal heart MRI",
+  "summary": "Moving pictures of a beating heart in the standard views."
+ },
+ {
+  "id": "usg-thorax",
+  "modality": "usg",
+  "region": "thorax",
+  "title": "Normal echocardiogram",
+  "summary": "The standard views of a normal heart: long axis, short axis and four chambers, as moving clips.",
+  "kind": "normal"
+ },
+ {
+  "id": "xray-thorax",
+  "modality": "xray",
+  "region": "thorax",
+  "title": "Normal chest radiograph",
+  "summary": "A normal frontal and lateral chest: heart, lungs, mediastinum, diaphragm and bones.",
+  "kind": "normal"
+ },
+ {
+  "id": "ct-thorax-1-nodule",
+  "modality": "ct",
+  "region": "thorax",
+  "title": "Spiculated lung nodule",
+  "summary": "A 2.5 cm spiculated nodule in the left lower lobe, the shape that most suggests lung cancer.",
+  "kind": "pathology",
+  "finding": "Lung nodule"
+ },
+ {
+  "id": "ct-thorax-2-dissection",
+  "modality": "ct",
+  "region": "thorax",
+  "title": "Aortic dissection, Stanford type B",
+  "summary": "A flap splits the descending aorta from the distal arch down into the abdomen, while the ascending aorta is spared.",
+  "kind": "pathology",
+  "finding": "Aortic dissection"
+ },
+ {
+  "id": "ct-thorax-3-trauma",
+  "modality": "ct",
+  "region": "thorax",
+  "title": "Chest trauma: pneumothorax and lung contusion",
+  "summary": "Air around both lungs and in the mediastinum, with contusion of the left lung and air under the skin.",
+  "kind": "pathology",
+  "finding": "Pneumothorax"
+ },
+ {
+  "id": "ct-thorax-hrct-1-uip",
+  "modality": "ct",
+  "region": "thorax",
+  "title": "HRCT: usual interstitial pneumonia (UIP)",
+  "summary": "Basal, subpleural honeycombing with reticulation and traction bronchiectasis.",
+  "kind": "pathology",
+  "finding": "Usual interstitial pneumonia (UIP)"
+ },
+ {
+  "id": "ct-thorax-hrct-2-nsip",
+  "modality": "ct",
+  "region": "thorax",
+  "title": "HRCT: nonspecific interstitial pneumonia (NSIP)",
+  "summary": "Symmetric lower-lobe ground glass with fine reticulation and no honeycombing.",
+  "kind": "pathology",
+  "finding": "Nonspecific interstitial pneumonia (NSIP)"
+ },
+ {
+  "id": "ct-thorax-hrct-3-emphysema",
+  "modality": "ct",
+  "region": "thorax",
+  "title": "HRCT: emphysema, centrilobular and panlobular",
+  "summary": "Holes without walls: in the upper lobes around the lobule centre, or spread evenly through the lower lobes.",
+  "kind": "pathology",
+  "finding": "Emphysema"
+ },
+ {
+  "id": "ct-thorax-hrct-4-bronchiectasis",
+  "modality": "ct",
+  "region": "thorax",
+  "title": "HRCT: bronchiectasis",
+  "summary": "Bronchi wider than their arteries, not tapering, out to the lung edge: cylindrical to cystic.",
+  "kind": "pathology",
+  "finding": "Bronchiectasis"
+ },
+ {
+  "id": "mri-thorax-2-dcm",
+  "modality": "mri",
+  "region": "thorax",
+  "title": "Dilated cardiomyopathy",
+  "summary": "A large, round left ventricle with thin walls that barely moves through the heartbeat.",
+  "kind": "pathology",
+  "finding": "Cardiomyopathy"
+ },
+ {
+  "id": "mri-thorax-3-hcm",
+  "modality": "mri",
+  "region": "thorax",
+  "title": "Hypertrophic cardiomyopathy",
+  "summary": "Very thick left ventricular walls and a small cavity that almost closes at the end of each beat.",
+  "kind": "pathology",
+  "finding": "Cardiomyopathy"
+ },
+ {
+  "id": "usg-thorax-1-dilated-cardiomyopathy",
+  "modality": "usg",
+  "region": "thorax",
+  "title": "Dilated cardiomyopathy",
+  "summary": "A large, round left ventricle that hardly squeezes, with an ejection fraction of 29 percent.",
+  "kind": "pathology",
+  "finding": "Dilated cardiomyopathy"
+ },
+ {
+  "id": "usg-thorax-2-aortic-stenosis",
+  "modality": "usg",
+  "region": "thorax",
+  "title": "Severe aortic stenosis",
+  "summary": "A thick, bright, calcified aortic valve with a jet of 4.3 metres per second.",
+  "kind": "pathology",
+  "finding": "Aortic stenosis"
+ },
+ {
+  "id": "usg-thorax-3-pleural-effusion",
+  "modality": "usg",
+  "region": "thorax",
+  "title": "Pleural effusion",
+  "summary": "A large black collection of fluid in the right chest, scanned before it was drained.",
+  "kind": "pathology",
+  "finding": "Pleural effusion"
+ },
+ {
+  "id": "xray-thorax-1-pneumothorax",
+  "modality": "xray",
+  "region": "thorax",
+  "title": "Spontaneous pneumothorax",
+  "summary": "Air around the left lung: a thin white lung edge with no lung markings beyond it.",
+  "kind": "pathology",
+  "finding": "Pneumothorax"
+ },
+ {
+  "id": "xray-thorax-2-heart-failure",
+  "modality": "xray",
+  "region": "thorax",
+  "title": "Congestive heart failure",
+  "summary": "A big heart, upper lobe vessels, Kerley B lines and fluid.",
+  "kind": "pathology",
+  "finding": "Cardiac failure"
+ },
+ {
+  "id": "xray-thorax-3-pleural-effusion",
+  "modality": "xray",
+  "region": "thorax",
+  "title": "Large pleural effusion",
+  "summary": "A white-out of the left chest pushing the heart to the right, and a meniscus on a lateral view.",
+  "kind": "pathology",
+  "finding": "Pleural effusion"
+ },
+ {
+  "id": "xray-thorax-4-consolidation",
+  "modality": "xray",
+  "region": "thorax",
+  "title": "Lobar pneumonia",
+  "summary": "A dense white right upper lobe sharply limited by the horizontal fissure.",
+  "kind": "pathology",
+  "finding": "Consolidation"
+ },
+ {
+  "id": "xray-thorax-5-lobar-collapse",
+  "modality": "xray",
+  "region": "thorax",
+  "title": "Lobar collapse patterns",
+  "summary": "Left upper lobe collapse on frontal and lateral views, left lower lobe collapse behind the heart, and a whole lung collapsed.",
+  "kind": "pathology",
+  "finding": "Lobar collapse"
+ },
+ {
+  "id": "xray-thorax-6-tuberculosis",
+  "modality": "xray",
+  "region": "thorax",
+  "title": "Pulmonary tuberculosis",
+  "summary": "Active cavitating TB, miliary TB, fibrocavitary destruction of a lung, and old healed TB with pulled-up hila.",
+  "kind": "pathology",
+  "finding": "Pulmonary tuberculosis"
+ },
+ {
+  "id": "xray-thorax-7-lung-mass",
+  "modality": "xray",
+  "region": "thorax",
+  "title": "Lung mass: apical tumour and metastases",
+  "summary": "A Pancoast tumour at the lung apex, seen subtly and obviously, and many round metastases.",
+  "kind": "pathology",
+  "finding": "Lung mass"
+ },
+ {
+  "id": "ct-abdomen",
+  "modality": "ct",
+  "region": "abdomen",
+  "title": "Normal upper abdomen, portal venous phase",
+  "summary": "Half-millimetre slices with contrast, from the liver dome to the lower poles of the kidneys."
+ },
+ {
+  "id": "ct-abdomen-cect",
+  "modality": "ct",
+  "region": "abdomen",
+  "title": "Contrast phases of the abdomen",
+  "summary": "One patient scanned three times: before contrast, in the late arterial phase and five minutes later, on one linked grid."
+ },
+ {
+  "id": "ct-trunk",
+  "modality": "ct",
+  "region": "abdomen",
+  "title": "Normal abdomen and pelvis with contrast",
+  "summary": "From the diaphragm to the hip joints, with every major organ, vessel, muscle and bone named wherever you scroll."
+ },
+ {
+  "id": "mri-abdomen",
+  "modality": "mri",
+  "region": "abdomen",
+  "title": "Normal upper abdomen MRI",
+  "summary": "T1 in phase and out of phase, and T2 with the fat signal removed."
+ },
+ {
+  "id": "mri-pelvis-female",
+  "modality": "mri",
+  "region": "abdomen",
+  "title": "Normal female pelvis MRI",
+  "summary": "High-resolution T2 for all three planes, with about 80 outlined structures."
+ },
+ {
+  "id": "mri-pelvis-male",
+  "modality": "mri",
+  "region": "abdomen",
+  "title": "Normal male pelvis MRI",
+  "summary": "High-resolution T2 for all three planes, with about 75 outlined structures."
+ },
+ {
+  "id": "usg-abdomen",
+  "modality": "usg",
+  "region": "abdomen",
+  "title": "Normal kidneys, liver and bladder",
+  "summary": "A young adult with normal kidneys, a normal liver and a full bladder with a ureteric jet.",
+  "kind": "normal"
+ },
+ {
+  "id": "usg-abdomen-0-fetal-views",
+  "modality": "usg",
+  "region": "abdomen",
+  "title": "Fetal anomaly scan: the standard views",
+  "summary": "The head, abdomen, femur and four-chamber heart planes from one routine pregnancy scan, and what each must show.",
+  "kind": "normal"
+ },
+ {
+  "id": "usg-abdomen-0-first-trimester",
+  "modality": "usg",
+  "region": "abdomen",
+  "title": "Normal pregnancy at 13 weeks",
+  "summary": "A single live fetus at 13 weeks, with crown-rump length, nuchal translucency and heart rate.",
+  "kind": "normal"
+ },
+ {
+  "id": "xray-abdomen",
+  "modality": "xray",
+  "region": "abdomen",
+  "title": "Normal abdominal radiograph",
+  "summary": "A supine abdomen: bowel gas, solid organs, bones and the outlines of the psoas and kidneys.",
+  "kind": "normal"
+ },
+ {
+  "id": "ct-abdomen-1-hcc",
+  "modality": "ct",
+  "region": "abdomen",
+  "title": "Hepatocellular carcinoma",
+  "summary": "A 4 cm tumour near the caudate lobe in a patient treated for liver cancer.",
+  "kind": "pathology",
+  "finding": "Liver lesions"
+ },
+ {
+  "id": "ct-abdomen-2-kidney",
+  "modality": "ct",
+  "region": "abdomen",
+  "title": "Renal tumour",
+  "summary": "A small enhancing mass at the back of the right kidney, later removed at surgery.",
+  "kind": "pathology",
+  "finding": "Renal tumour"
+ },
+ {
+  "id": "ct-abdomen-3-pancreatitis",
+  "modality": "ct",
+  "region": "abdomen",
+  "title": "Acute pancreatitis with a fluid collection",
+  "summary": "A swollen pancreas with stranding around it and a fluid collection in front of it.",
+  "kind": "pathology",
+  "finding": "Acute pancreatitis"
+ },
+ {
+  "id": "ct-abdomen-cect-1-liver-mets",
+  "modality": "ct",
+  "region": "abdomen",
+  "title": "Colorectal liver metastasis",
+  "summary": "A 12 mm low-density metastasis high in the right liver, scanned before liver surgery.",
+  "kind": "pathology",
+  "finding": "Liver metastasis"
+ },
+ {
+  "id": "ct-abdomen-cect-2-appendicitis",
+  "modality": "ct",
+  "region": "abdomen",
+  "title": "Acute appendicitis (probable)",
+  "summary": "A swollen, thick-walled appendix hanging down from the caecum in a 33-year-old.",
+  "kind": "pathology",
+  "finding": "Acute appendicitis"
+ },
+ {
+  "id": "ct-abdomen-cect-3-aaa",
+  "modality": "ct",
+  "region": "abdomen",
+  "title": "Abdominal aortic aneurysm",
+  "summary": "A 6.5 cm infrarenal aneurysm lined with thrombus, on a CT angiogram.",
+  "kind": "pathology",
+  "finding": "Abdominal aortic aneurysm"
+ },
+ {
+  "id": "mri-abdomen-1-prostate",
+  "modality": "mri",
+  "region": "abdomen",
+  "title": "Prostate cancer",
+  "summary": "A small focus in the left peripheral zone that is bright on high b-value diffusion and dark on ADC.",
+  "kind": "pathology",
+  "finding": "Prostate cancer"
+ },
+ {
+  "id": "usg-abdomen-1-gallstones",
+  "modality": "usg",
+  "region": "abdomen",
+  "title": "Gallstones",
+  "summary": "Bright stones with clean shadows in a thin-walled gallbladder that move when the patient turns.",
+  "kind": "pathology",
+  "finding": "Gallstones"
+ },
+ {
+  "id": "usg-abdomen-10-free-fluid",
+  "modality": "usg",
+  "region": "abdomen",
+  "title": "Free fluid in Morison pouch",
+  "summary": "A dark stripe of fluid between the liver and the right kidney.",
+  "kind": "pathology",
+  "finding": "Free fluid"
+ },
+ {
+  "id": "usg-abdomen-11-ovarian-cysts",
+  "modality": "usg",
+  "region": "abdomen",
+  "title": "Ovarian cysts: simple, haemorrhagic and endometrioma",
+  "summary": "Three cysts to tell apart: a black simple cyst, a lacy haemorrhagic cyst and a ground-glass endometrioma.",
+  "kind": "pathology",
+  "finding": "Ovarian cyst"
+ },
+ {
+  "id": "usg-abdomen-12-ectopic-pregnancy",
+  "modality": "usg",
+  "region": "abdomen",
+  "title": "Ectopic pregnancy",
+  "summary": "An empty uterus with a tubal ring beside the ovary, the blob sign, and blood in Morison pouch.",
+  "kind": "pathology",
+  "finding": "Ectopic pregnancy"
+ },
+ {
+  "id": "usg-abdomen-13-liver-abscess",
+  "modality": "usg",
+  "region": "abdomen",
+  "title": "Liver abscess",
+  "summary": "A heteroechoic mass in segment VI, an abscess with bright gas inside, and non-enhancing pus on contrast ultrasound.",
+  "kind": "pathology",
+  "finding": "Liver abscess"
+ },
+ {
+  "id": "usg-abdomen-2-fatty-liver",
+  "modality": "usg",
+  "region": "abdomen",
+  "title": "Fatty liver",
+  "summary": "A large, bright liver that fades with depth, much brighter than the kidney.",
+  "kind": "pathology",
+  "finding": "Fatty liver"
+ },
+ {
+  "id": "usg-abdomen-3-cirrhosis",
+  "modality": "usg",
+  "region": "abdomen",
+  "title": "Cirrhosis with a large spleen",
+  "summary": "A coarse liver, a spleen of 16.6 cm and the portal vein checked with Doppler.",
+  "kind": "pathology",
+  "finding": "Cirrhosis"
+ },
+ {
+  "id": "usg-abdomen-4-liver-cysts",
+  "modality": "usg",
+  "region": "abdomen",
+  "title": "Liver cysts",
+  "summary": "Black, round cysts with thin walls, bright echoes behind them and no blood flow inside.",
+  "kind": "pathology",
+  "finding": "Liver cysts"
+ },
+ {
+  "id": "usg-abdomen-5-renal-cyst",
+  "modality": "usg",
+  "region": "abdomen",
+  "title": "Simple renal cyst",
+  "summary": "A 1.9 cm black cyst at the lower pole of the right kidney, with no flow inside.",
+  "kind": "pathology",
+  "finding": "Renal cyst"
+ },
+ {
+  "id": "usg-abdomen-6-renal-mass",
+  "modality": "usg",
+  "region": "abdomen",
+  "title": "Solid renal mass",
+  "summary": "A 4.7 cm solid lump at the lower pole of the right kidney that needs CT or MRI.",
+  "kind": "pathology",
+  "finding": "Renal mass"
+ },
+ {
+  "id": "usg-abdomen-7-twins",
+  "modality": "usg",
+  "region": "abdomen",
+  "title": "Twin pregnancy with a dividing membrane",
+  "summary": "Two fetuses separated by a dividing membrane, in a high-risk twin scan.",
+  "kind": "pathology",
+  "finding": "Twin pregnancy"
+ },
+ {
+  "id": "usg-abdomen-8-hydronephrosis",
+  "modality": "usg",
+  "region": "abdomen",
+  "title": "Hydronephrosis",
+  "summary": "A dilated collecting system in two kidneys: moderate, and long-standing with a thin cortex.",
+  "kind": "pathology",
+  "finding": "Hydronephrosis"
+ },
+ {
+  "id": "usg-abdomen-9-appendicitis",
+  "modality": "usg",
+  "region": "abdomen",
+  "title": "Acute appendicitis",
+  "summary": "A thick, tubular, non-compressible appendix in the right lower quadrant.",
+  "kind": "pathology",
+  "finding": "Acute appendicitis"
+ },
+ {
+  "id": "xray-abdomen-1-small-bowel-obstruction",
+  "modality": "xray",
+  "region": "abdomen",
+  "title": "Small bowel obstruction",
+  "summary": "Dilated central small bowel loops and stepped air-fluid levels.",
+  "kind": "pathology",
+  "finding": "Small bowel obstruction"
+ },
+ {
+  "id": "xray-abdomen-2-free-gas",
+  "modality": "xray",
+  "region": "abdomen",
+  "title": "Free gas under the diaphragm",
+  "summary": "A dark crescent of gas between the right hemidiaphragm and the liver.",
+  "kind": "pathology",
+  "finding": "Free gas under the diaphragm"
+ },
+ {
+  "id": "xray-abdomen-3-renal-calculus",
+  "modality": "xray",
+  "region": "abdomen",
+  "title": "Staghorn renal calculus",
+  "summary": "A large branching stone filling the collecting system of the kidney.",
+  "kind": "pathology",
+  "finding": "Renal calculus"
+ },
+ {
+  "id": "ct-hand",
+  "modality": "ct",
+  "region": "upper",
+  "title": "Normal forearm, wrist and hand",
+  "summary": "The left hand, resting on the abdomen during a body scan. Spacing is 1.5 mm, so use it for orientation, not fine detail."
+ },
+ {
+  "id": "ct-upper",
+  "modality": "ct",
+  "region": "upper",
+  "title": "Normal shoulders",
+  "summary": "Both shoulders with contrast, from the acromion to the upper arm."
+ },
+ {
+  "id": "usg-upper",
+  "modality": "usg",
+  "region": "upper",
+  "title": "Normal shoulder and arm",
+  "summary": "A normal supraspinatus tendon over the humeral head, and a normal biceps muscle.",
+  "kind": "normal"
+ },
+ {
+  "id": "xray-upper",
+  "modality": "xray",
+  "region": "upper",
+  "title": "Normal shoulder and elbow",
+  "summary": "A Grashey view of the shoulder and a lateral elbow: the joints and the landmarks used to judge them.",
+  "kind": "normal"
+ },
+ {
+  "id": "mri-upper-1-sarcoma",
+  "modality": "mri",
+  "region": "upper",
+  "title": "Soft-tissue sarcoma of the arm",
+  "summary": "A large, mixed-signal mass in the front of the left upper arm, in the biceps.",
+  "kind": "pathology",
+  "finding": "Soft-tissue sarcoma"
+ },
+ {
+  "id": "usg-upper-1-supraspinatus-tear",
+  "modality": "usg",
+  "region": "upper",
+  "title": "Partial tear of the supraspinatus tendon",
+  "summary": "A dark gap on the joint side of the supraspinatus where it attaches to the humerus.",
+  "kind": "pathology",
+  "finding": "Rotator cuff tear"
+ },
+ {
+  "id": "usg-upper-2-biceps-rupture",
+  "modality": "usg",
+  "region": "upper",
+  "title": "Rupture of the long head of biceps",
+  "summary": "The torn biceps muscle pulled down the arm, with a haematoma in the gap.",
+  "kind": "pathology",
+  "finding": "Biceps rupture"
+ },
+ {
+  "id": "usg-upper-3-vein-thrombosis",
+  "modality": "usg",
+  "region": "upper",
+  "title": "Axillary and subclavian vein thrombosis",
+  "summary": "Echogenic clot filling the vein, with no colour flow, beside a normal artery.",
+  "kind": "pathology",
+  "finding": "Upper limb vein thrombosis"
+ },
+ {
+  "id": "xray-upper-1-colles-fracture",
+  "modality": "xray",
+  "region": "upper",
+  "title": "Colles fracture",
+  "summary": "A fracture of the distal radius with the fragment tilted toward the back of the hand.",
+  "kind": "pathology",
+  "finding": "Colles fracture"
+ },
+ {
+  "id": "xray-upper-2-supracondylar-fracture",
+  "modality": "xray",
+  "region": "upper",
+  "title": "Supracondylar fracture of the humerus",
+  "summary": "A displaced fracture just above the elbow in a child.",
+  "kind": "pathology",
+  "finding": "Supracondylar fracture"
+ },
+ {
+  "id": "xray-upper-3-shoulder-dislocation",
+  "modality": "xray",
+  "region": "upper",
+  "title": "Anterior shoulder dislocation",
+  "summary": "The humeral head lies below the coracoid, out of the glenoid.",
+  "kind": "pathology",
+  "finding": "Shoulder dislocation"
+ },
+ {
+  "id": "ct-hip",
+  "modality": "ct",
+  "region": "lower",
+  "title": "Normal hips and thighs",
+  "summary": "Both legs with contrast, from the hip joints to the femoral condyles."
+ },
+ {
+  "id": "ct-lower",
+  "modality": "ct",
+  "region": "lower",
+  "title": "Normal knee, leg, ankle and foot",
+  "summary": "Both legs from just above the knee to the toes at 1 mm, without contrast. Best for bones, joints and tendons."
+ },
+ {
+  "id": "mri-knee",
+  "modality": "mri",
+  "region": "lower",
+  "title": "Normal knee MRI",
+  "summary": "A left knee in five series, with detail down to 0.35 mm."
+ },
+ {
+  "id": "usg-lower",
+  "modality": "usg",
+  "region": "lower",
+  "title": "Normal femoral vein compression",
+  "summary": "A clip of the thigh veins: the femoral vein squashes flat under the probe, so there is no clot.",
+  "kind": "normal"
+ },
+ {
+  "id": "usg-lower-hip",
+  "modality": "usg",
+  "region": "lower",
+  "title": "Normal infant hip (Graf method)",
+  "summary": "How the baby's hip is measured for dysplasia: alpha and beta angles on the standard coronal view.",
+  "kind": "normal"
+ },
+ {
+  "id": "xray-lower",
+  "modality": "xray",
+  "region": "lower",
+  "title": "Normal hip and knee",
+  "summary": "A frontal hip and the knee in two views: the femoral head and neck, the joint spaces and the patella.",
+  "kind": "normal"
+ },
+ {
+  "id": "ct-lower-1-pelvis",
+  "modality": "ct",
+  "region": "lower",
+  "title": "Pelvic ring fracture",
+  "summary": "Fractures of both left pubic rami and the back of the left ilium: the ring is broken in front and behind.",
+  "kind": "pathology",
+  "finding": "Pelvic ring fracture"
+ },
+ {
+  "id": "mri-lower-1-sarcoma",
+  "modality": "mri",
+  "region": "lower",
+  "title": "Soft-tissue sarcoma of the thigh",
+  "summary": "A large mass in the medial upper left thigh, with oedema in the muscles around it.",
+  "kind": "pathology",
+  "finding": "Soft-tissue sarcoma"
+ },
+ {
+  "id": "usg-lower-1-dvt",
+  "modality": "usg",
+  "region": "lower",
+  "title": "Deep vein thrombosis",
+  "summary": "A femoral vein that stays open under the probe, and clotted calf veins next to a flowing artery.",
+  "kind": "pathology",
+  "finding": "Deep vein thrombosis"
+ },
+ {
+  "id": "usg-lower-2-baker-cyst",
+  "modality": "usg",
+  "region": "lower",
+  "title": "Baker cyst",
+  "summary": "A 4.2 cm fluid-filled sac behind the knee.",
+  "kind": "pathology",
+  "finding": "Baker cyst"
+ },
+ {
+  "id": "usg-lower-3-achilles-rupture",
+  "modality": "usg",
+  "region": "lower",
+  "title": "Achilles tendon rupture",
+  "summary": "A long gap in the Achilles tendon, with no bone injury.",
+  "kind": "pathology",
+  "finding": "Achilles tendon rupture"
+ },
+ {
+  "id": "xray-lower-1-neck-of-femur-fracture",
+  "modality": "xray",
+  "region": "lower",
+  "title": "Fracture of the neck of the femur",
+  "summary": "A displaced fracture of the right femoral neck in an older woman.",
+  "kind": "pathology",
+  "finding": "Neck of femur fracture"
+ },
+ {
+  "id": "xray-lower-2-knee-osteoarthritis",
+  "modality": "xray",
+  "region": "lower",
+  "title": "Osteoarthritis of the knee",
+  "summary": "Narrowing of the joint space with bony spurs at the edges of the joint.",
+  "kind": "pathology",
+  "finding": "Knee osteoarthritis"
+ },
+ {
+  "id": "xray-lower-3-ankle-fracture",
+  "modality": "xray",
+  "region": "lower",
+  "title": "Weber B ankle fracture",
+  "summary": "An oblique fracture of the distal fibula at the level of the ankle joint.",
+  "kind": "pathology",
+  "finding": "Ankle fracture"
+ }
+]

@@ -1,0 +1,79 @@
+{
+ "modality": "ct",
+ "region": "thorax",
+ "kind": "normal",
+ "title": "Normal HRCT of the lungs",
+ "summary": "Thin 1 mm sharp-kernel slices in a lung window: how to read HRCT, and the secondary pulmonary lobule every pattern is built on.",
+ "source": {
+  "series": [
+   {
+    "id": "sharp",
+    "name": "Sharp lung kernel, 1 mm",
+    "path": "nlst-sharp",
+    "preset": "lung"
+   }
+  ],
+  "z": [
+   -262,
+   -35
+  ]
+ },
+ "contrast": "None. A low-dose scan, so the lung looks a little grainy; a diagnostic HRCT uses a higher dose.",
+ "normality": "This 56-year-old was screened for lung cancer three years in a row, and all three scans were read as negative with no significant abnormality. Screening participants were heavy smokers, so small incidental changes are possible. A small calcification sits beside the aortic arch, where the ligamentum arteriosum runs.",
+ "presets": [
+  "lung",
+  "mediastinum",
+  "bone",
+  "soft"
+ ],
+ "findings": "Lungs of normal volume and even density. Vessels taper smoothly towards the pleura. Bronchi are thin-walled and no wider than the artery beside them, and are not seen in the outer centimetre of lung. The fissures are thin and smooth. No reticulation, honeycombing, ground glass, nodules or low-density areas.",
+ "signs": [
+  "HRCT means thin slices (1 mm or less) with a sharp kernel and a lung window (about W 1500, L -600). Diffuse lung disease is read on these, usually with prone and expiratory images too.",
+  "The secondary pulmonary lobule is the unit of HRCT: a polygon 1 to 2.5 cm across, walled by interlobular septa, with an artery and bronchiole in its centre and veins and lymphatics in its walls.",
+  "On a normal scan you see the centrilobular artery as a dot 5 to 10 mm from the pleura. You do not see the septa, the bronchioles, or bronchi in the outer 1 cm.",
+  "Each bronchus runs beside its artery and is about the same width (ratio about 1). A bronchus clearly wider than its artery, a bronchus that does not taper, or one visible within 1 cm of the pleura is bronchiectasis.",
+  "Name a pattern by where it sits in the lobule: septal (thick septa), centrilobular (dots and tree-in-bud away from the pleura), perilymphatic (nodules on fissures and septa) or random.",
+  "Then say where in the lungs: upper or lower, central or subpleural. UIP and NSIP are lower and subpleural; centrilobular emphysema is upper.",
+  "Dependent density: the back of the lungs is a little denser when lying flat. It disappears on prone images, unlike early fibrosis."
+ ],
+ "report": "HRCT chest: normal lung volumes and attenuation. No reticulation, honeycombing, traction bronchiectasis, ground-glass opacity, nodules or emphysema. Normal calibre airways. Conclusion: normal HRCT.",
+ "scan": {
+  "Scanner": "Siemens Sensation 16",
+  "Tube voltage": "120 kVp",
+  "Kernel": "B80f (sharp)"
+ },
+ "credits": [
+  {
+   "what": "Images",
+   "text": "National Lung Screening Trial Research Team (2013), The Cancer Imaging Archive, doi 10.7937/TCIA.HMQ8-J677. Participant 213572, trimmed and repacked for the web.",
+   "licence": "CC BY 4.0",
+   "url": "https://doi.org/10.7937/TCIA.HMQ8-J677"
+  }
+ ],
+ "levels": [
+  {
+   "name": "Apices",
+   "z": -60,
+   "note": "Start at the top. The apices are where centrilobular emphysema and old infection begin. Vessels fan out evenly and fade towards the pleura.",
+   "mark": "O:Trachea 7,-157; O:Right lung apex -49,-146; O:Left lung apex 62,-150"
+  },
+  {
+   "name": "Main bronchi",
+   "z": -110,
+   "note": "Follow the airways out from the carina. Walls are thin and smooth. Each bronchus has an artery of about the same width running beside it.",
+   "mark": "O:Right main bronchus -16,-148; O:Left main bronchus 27,-134; O:Bronchus beside its artery 65,-150; O:Outer lung, no bronchi visible -88,-160"
+  },
+  {
+   "name": "Bronchus and artery pairs",
+   "z": -175,
+   "note": "In the lower lobes look at each round bronchus and the dot of its artery. Same size is normal. A ring clearly bigger than its dot (signet ring) is bronchiectasis.",
+   "mark": "O:Right lower lobe bronchus and artery -36,-118; O:Left lower lobe bronchus and artery 71,-116; V:Centrilobular artery, 5 to 10 mm from the pleura -88,-174"
+  },
+  {
+   "name": "Bases",
+   "z": -235,
+   "note": "The bases and the outer lung are where UIP and NSIP begin. The back of the lung may look slightly denser when lying flat: that is dependent density, not fibrosis.",
+   "mark": "O:Right posterior costophrenic recess -42,-76; O:Left lower lobe base 93,-101"
+  }
+ ]
+}
